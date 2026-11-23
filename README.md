@@ -11,3 +11,9 @@ This project was started from the SO4R_Interlock V3 `Transfer_Switch_Quad` KiCad
 - Add an SDR input limiter
 - Add a PTT/SEND input and transmit/receive sequencing
 - Choose an enclosure
+
+## License
+
+Copyright (C) 2026 Jeff Millar, WA1HCO
+
+This project is licensed under the GNU General Public License, version 3 or (at your option) any later version. See [LICENSE](LICENSE).

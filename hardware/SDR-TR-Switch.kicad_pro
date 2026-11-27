@@ -537,11 +537,50 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.4,
-        "name": "Signal",
+        "clearance": 0.2,
+        "line_style": 0,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgb(255, 0, 0)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.2,
+        "line_style": 0,
+        "name": "RF",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgb(0, 0, 255)",
+        "track_width": 0.3424,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "bus_width": 10,
+        "clearance": 0.2,
+        "line_style": 0,
+        "name": "RF_power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgb(194, 0, 0)",
+        "track_width": 2.5,
+        "tuning_profile": "",
+        "via_diameter": 2.5,
+        "via_drill": 0.6,
+        "wire_width": 10
+      },
+      {
+        "clearance": 0.4,
+        "line_style": 0,
+        "name": "Signal",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgb(0, 132, 0)",
         "track_width": 0.4,
         "tuning_profile": "",
         "via_diameter": 0.5,
@@ -552,7 +591,47 @@
       "version": 5
     },
     "net_colors": {},
-    "netclass_assignments": {},
+    "netclass_assignments": {
+      "/RF_rx_scvr": [
+        "RF"
+      ],
+      "GND": [
+        "RF"
+      ],
+      "Net-(C11-Pad1)": [
+        "RF"
+      ],
+      "Net-(C11-Pad2)": [
+        "RF"
+      ],
+      "Net-(D5-A)": [
+        "RF"
+      ],
+      "Net-(J15-In)": [
+        "RF"
+      ],
+      "Net-(J16-In)": [
+        "RF"
+      ],
+      "Net-(U1-PORT1)": [
+        "RF"
+      ],
+      "Net-(U1-SUM)": [
+        "RF"
+      ],
+      "Net-(U2-PORT1)": [
+        "RF"
+      ],
+      "Net-(U2-PORT2)": [
+        "RF"
+      ],
+      "Net-(U3-RF-IN)": [
+        "RF"
+      ],
+      "Net-(U3-RF-OUT{slash}DC)": [
+        "RF"
+      ]
+    },
     "netclass_patterns": [
       {
         "netclass": "Signal",
@@ -585,6 +664,42 @@
       {
         "netclass": "Signal",
         "pattern": "GND"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/RF_thru"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/RF_ant"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/RF_xcvr"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "/RLY"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/RF_rx_ant"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/RF_rx_scvr"
+      },
+      {
+        "netclass": "RF_power",
+        "pattern": "/RF_thru"
+      },
+      {
+        "netclass": "RF_power",
+        "pattern": "/RF_xcvr"
+      },
+      {
+        "netclass": "RF_power",
+        "pattern": "/RF_ant"
       }
     ]
   },
@@ -728,7 +843,7 @@
         "uuid": "d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR27-70,C5-21,D1,D5-6,H1,J3-4,J6,J11-16,K9-11,L1-4,Q1-2,R1-14,U1-6",
+    "used_designators": "#FLG1-2,#PWR27-70,C5-21,D1-2,D5-7,H1,J3-4,J6,J11-16,K9-11,L1-4,Q1-2,R1-14,U1-6",
     "variants": []
   },
   "sheets": [

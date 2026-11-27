@@ -562,15 +562,15 @@
       },
       {
         "bus_width": 10,
-        "clearance": 0.2,
+        "clearance": 0.8,
         "line_style": 0,
         "name": "RF_power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgb(194, 0, 0)",
-        "track_width": 2.5,
+        "track_width": 1.0,
         "tuning_profile": "",
-        "via_diameter": 2.5,
+        "via_diameter": 1.5,
         "via_drill": 0.6,
         "wire_width": 10
       },
@@ -592,7 +592,10 @@
     },
     "net_colors": {},
     "netclass_assignments": {
-      "/RF_rx_scvr": [
+      "/RF_rx_xcvr": [
+        "RF"
+      ],
+      "/RF_thru": [
         "RF"
       ],
       "GND": [
@@ -843,7 +846,7 @@
         "uuid": "d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR27-70,C5-21,D1-2,D5-7,H1,J3-4,J6,J11-16,K9-11,L1-4,Q1-2,R1-14,U1-6",
+    "used_designators": "#FLG1-2,#PWR27-70,C5-21,D1-2,D5-7,H1,J3-4,J6,J11-16,K4-6,K9-11,L1-4,Q1-2,R1-14,U1-6",
     "variants": []
   },
   "sheets": [

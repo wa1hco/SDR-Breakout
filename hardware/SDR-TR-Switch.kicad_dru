@@ -27,5 +27,8 @@
 	(constraint hole_clearance (min 0.2mm))
 	(condition "A.Type == 'Pad' && !A.isPlated()"))
 
-(rule "JLCPCB silk to pad"
-	(constraint silk_clearance (min 0.15mm)))
+# Silk-to-silk only. Silk printed over masked copper (tracks, pours) is fine at
+# JLCPCB; silk on exposed pads is caught by the solder-mask clipping check.
+(rule "JLCPCB silk to silk"
+	(constraint silk_clearance (min 0.15mm))
+	(condition "A.Layer == B.Layer"))

@@ -512,7 +512,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "SDR-TR-Switch.kicad_pro",
+    "filename": "SDR-Breakout.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -838,8 +838,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "SDR-TR-Switch.kicad_sch",
-        "name": "SDR-TR-Switch",
+        "filename": "SDR-Breakout.kicad_sch",
+        "name": "SDR-Breakout",
         "uuid": "d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
       }
     ],
@@ -849,7 +849,7 @@
   "sheets": [
     [
       "d2a8dc25-3838-46c3-afb5-ecb8e9e38910",
-      "SDR-TR-Switch"
+      "SDR-Breakout"
     ]
   ],
   "text_variables": {},

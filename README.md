@@ -1,12 +1,15 @@
-# SDR-TR-Switch
+# SDR Breakout
 
-An SDR T/R switch accessory that sits between a transceiver (or amplifier) and an antenna. On receive it feeds the antenna to a separate SDR receiver. On transmit, PTT/SEND-keyed relays switch the antenna to the transceiver and short or terminate the SDR port so transmit power cannot damage the SDR. A limiter on the SDR input provides a second layer of protection.
+*Formerly SDR-TR-Switch.*
 
-This project was started from the SO4R_Interlock V3 `Transfer_Switch_Quad` KiCad design, which will be adapted for the SDR T/R topology.
+SDR Breakout is an accessory that sits between a transceiver (or amplifier) and an antenna and breaks out a protected receive feed for an SDR. On receive it feeds the antenna to the radio and to a separate SDR receiver. On transmit, PTT/SEND-keyed relays switch the antenna to the transceiver and short or terminate the SDR port so transmit power cannot damage the SDR. A limiter on the SDR input provides a second layer of protection.
+
+This project was started from the SO4R_Interlock V3 `Transfer_Switch_Quad` KiCad design, which was adapted for the SDR T/R topology.
+
+The KiCad project is `hardware/SDR-Breakout.kicad_pro`.
 
 ## TODO
 
-- Pick a final project name
 - Adapt the relay topology for rig / antenna / SDR switching
 - Add an SDR input limiter
 - Add a PTT/SEND input and transmit/receive sequencing

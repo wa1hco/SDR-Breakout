@@ -3,7 +3,7 @@
 # JLCPCB 2-layer and 4-layer, 1 oz copper.
 # Conservative values that work for both processes.
 # Source: https://jlcpcb.com/capabilities/pcb-capabilities (read 2026-11-26)
-# Board Setup constraints and the Default net class are in SDR-TR-Switch.kicad_pro.
+# Board Setup constraints and the Default net class are in SDR-Breakout.kicad_pro.
 
 (rule "JLCPCB copper to board edge"
 	(constraint edge_clearance (min 0.3mm)))

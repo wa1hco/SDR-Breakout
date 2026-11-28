@@ -217,7 +217,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/08a8cd71-9602-4648-ae96-eea48657af98")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -363,7 +363,7 @@
 		(property ki_fp_filters "SOT?89*")
 		(path "/3c039439-8e4c-4873-9807-db436b07f5ed")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -635,7 +635,7 @@
 		(property ki_fp_filters "Relay*DPDT*Omron*G6K?2*")
 		(path "/d98e9115-c216-4d17-98e1-7d8e0c8ca027")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1031,7 +1031,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/573d4027-cda3-4aac-abf8-9b9ab1275652")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1177,7 +1177,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/9652c611-794c-43eb-ba7b-227f7f744773")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1461,7 +1461,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/50423547-db18-487f-af10-194bf442bdb4")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1615,7 +1615,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/b3c58817-e495-4ce0-b845-95df303dedd0")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1985,7 +1985,7 @@
 		(property ki_fp_filters "MiniCircuits*WW107*")
 		(path "/76307462-03ff-426b-a320-02ec5626a514")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -2365,7 +2365,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/2a9b556f-d021-4b88-9642-c4e7f8b6ed64")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2511,7 +2511,7 @@
 		(property ki_fp_filters "MiniCircuits*CD636*")
 		(path "/436c99a7-03c4-42d2-864b-f055dcc63d72")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(jumper_pad_groups
@@ -2911,7 +2911,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/324f17b0-11e7-4db6-92f1-a76e1e1f53ba")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3289,7 +3289,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6c7740bd-042d-4c78-a10d-5d38e47943b5")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3435,7 +3435,7 @@
 		(property ki_fp_filters "Relay*DPDT*Omron*G6K?2*")
 		(path "/1647b796-bc2b-479a-a4c1-1aa6893892aa")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3831,7 +3831,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/1256c970-0733-4d38-a51d-2cfd8a9fd8f7")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3985,7 +3985,7 @@
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/37938705-013d-4a97-8761-a0e69a1c2728")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4273,7 +4273,7 @@
 		(property ki_fp_filters "Relay*DPDT*Omron*G6K?2*")
 		(path "/fbfbbd6f-e67d-4b20-80e6-b0cb1c5a2821")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4669,7 +4669,7 @@
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/6906d4ca-e257-4934-b9e1-a513967ba7c3")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4960,7 +4960,7 @@
 		(property ki_fp_filters "Hammond_1590BB_Lid*")
 		(path "/993c18bb-f983-4257-80d1-b628dc352aa6")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(zone_connect 2)
 		(attr through_hole exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -5317,7 +5317,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d45a1375-1137-4025-8476-dadd8d16f8f2")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5471,7 +5471,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/dbca510f-d53e-4b20-afc5-609e6e8c8936")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5625,7 +5625,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/92a9c678-23c9-47b0-9b6f-4268e8402a49")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5779,7 +5779,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/9c1d8834-e35b-4177-b24c-52bd648e32f3")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5933,7 +5933,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/a0e0cee9-9e62-476b-95e6-d31f5723d86b")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6087,7 +6087,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0b3bd8b1-d698-4396-b931-dfcc23784ac6")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6241,7 +6241,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/835c02e1-4279-4351-baf0-446b5ef49e2a")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6387,7 +6387,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/e428d880-91e6-418e-8f1d-6413b771b41a")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6671,7 +6671,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/dbe9145e-2bfd-475c-956e-7d0a3c3971bc")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6825,7 +6825,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/7a51072c-37e6-4369-8724-618c657bfd3c")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6979,7 +6979,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/89e6fab7-5472-40a1-8407-20127113afff")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7133,7 +7133,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/586e88ff-16ae-44e5-858c-472591c33f46")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7287,7 +7287,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f6063b3f-3920-4afa-bc2e-f7b4e49a2dc8")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7441,7 +7441,7 @@
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/07c90732-9c29-4764-858d-83f16fd138e7")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7729,7 +7729,7 @@
 		(property ki_fp_filters "SOT?89*")
 		(path "/c88ec8dc-5c44-41bd-b089-8ad8383ce374")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8009,7 +8009,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/a687329e-d536-4324-9c0f-b78d69996c15")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8163,7 +8163,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5c90abc3-f9ba-4dff-b98e-275a1b0d1cc4")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8317,7 +8317,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/55c41d00-b56a-426d-89d1-e1cc4fcf2bf4")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8471,7 +8471,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c42f9e5a-3067-4e73-9d0b-d2733aa1da55")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8617,7 +8617,7 @@
 		(property ki_fp_filters "D*SMA*")
 		(path "/d593884d-a36c-491a-b16b-b476886022ba")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8901,7 +8901,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/32b66586-8afd-4fa3-a965-18a208b3b687")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9055,7 +9055,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7477c833-c63e-4a72-a377-821403ee1c9e")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9209,7 +9209,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d17e8706-c817-4c65-9528-efa9b39ba837")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9363,7 +9363,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0ba0b1a4-20f1-4d40-a6f8-fa1718532e9b")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9509,7 +9509,7 @@
 		(property ki_fp_filters "D*SMA*")
 		(path "/092e95aa-caf4-4c8d-8566-1ba75a129410")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9789,7 +9789,7 @@
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/e083fe4b-dc80-486b-b7da-7588f172fe28")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10119,7 +10119,7 @@
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/44459c9c-8d4b-44fb-8d3f-3cea077e304c")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10396,7 +10396,7 @@
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/1d8350ae-d0a8-4628-b437-202acffa46fd")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10726,7 +10726,7 @@
 		(property ki_fp_filters "RCA*Dual*")
 		(path "/a3dce26a-f3cc-4005-a6ee-f441f330392f")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11041,7 +11041,7 @@
 		(property ki_fp_filters "Anderson_Powerpole_Dual*")
 		(path "/a61d5a49-eee6-4077-84ce-749d40bef610")
 		(sheetname "/")
-		(sheetfile "SDR-TR-Switch.kicad_sch")
+		(sheetfile "SDR-Breakout.kicad_sch")
 		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line

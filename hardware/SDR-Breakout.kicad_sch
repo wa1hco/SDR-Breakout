@@ -5461,7 +5461,7 @@
 			(uuid "7ff2b0d8-fb97-4fed-a21f-be24e7b9b282")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR09")
 					(unit 1)
@@ -5540,7 +5540,7 @@
 			(uuid "fbe852a9-bc9f-41ef-80b3-224f0c5c68bd")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR013")
 					(unit 1)
@@ -5622,7 +5622,7 @@
 			(uuid "68c26fac-f6e1-4aa0-bd00-f16e8d0ed3ab")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "L1")
 					(unit 1)
@@ -5704,7 +5704,7 @@
 			(uuid "1624208f-5cde-4119-95e3-87deef94909f")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "R3")
 					(unit 1)
@@ -5785,7 +5785,7 @@
 			(uuid "cb481437-a404-46cb-bebe-a7961b2f8271")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "D2")
 					(unit 1)
@@ -5867,7 +5867,7 @@
 			(uuid "24a10596-b9b0-429f-958b-7d8088f93295")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "R9")
 					(unit 1)
@@ -5946,7 +5946,7 @@
 			(uuid "9c391e73-44db-49fd-affe-4567cb0f8856")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C7")
 					(unit 1)
@@ -6026,7 +6026,7 @@
 			(uuid "9627f6e6-22bc-4153-919f-45586fa6737e")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR03")
 					(unit 1)
@@ -6105,7 +6105,7 @@
 			(uuid "dbe36937-4b70-4ad6-9be3-1345912af35b")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR026")
 					(unit 1)
@@ -6184,7 +6184,7 @@
 			(uuid "3b8d3820-b11f-4542-9cfc-751928183b34")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR02")
 					(unit 1)
@@ -6263,7 +6263,7 @@
 			(uuid "b08c882e-4056-4a23-b276-1280c11d2967")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR029")
 					(unit 1)
@@ -6342,7 +6342,7 @@
 			(uuid "45dfc74a-6226-4158-a899-84673c647722")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C8")
 					(unit 1)
@@ -6441,7 +6441,7 @@
 			(uuid "244f6a8f-8488-4e99-bb7e-55ea3911028c")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "K1")
 					(unit 1)
@@ -6523,7 +6523,7 @@
 			(uuid "6fbea974-69fd-43f3-be48-25363fbefb00")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "J1")
 					(unit 1)
@@ -6602,7 +6602,7 @@
 			(uuid "d146d633-44b4-4a93-97c6-4e98ea4c483c")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR035")
 					(unit 1)
@@ -6681,7 +6681,7 @@
 			(uuid "7167ea12-1e74-4b91-81f0-1e9c639ea1dc")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C11")
 					(unit 1)
@@ -6760,7 +6760,7 @@
 			(uuid "7b69407e-7185-4d9b-9523-82a963c13b92")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR04")
 					(unit 1)
@@ -6840,7 +6840,7 @@
 			(uuid "2721f30e-c284-49b8-b719-ba5931b21bae")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR011")
 					(unit 1)
@@ -6919,7 +6919,7 @@
 			(uuid "13b64472-eba2-4a4b-817b-ccc3cba3464f")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR032")
 					(unit 1)
@@ -6998,7 +6998,7 @@
 			(uuid "c7164c50-6ba1-48df-9431-71e62b777546")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR016")
 					(unit 1)
@@ -7081,7 +7081,7 @@
 			(uuid "a2d3eddb-f3b6-40c4-8941-5921dad664b4")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "D5")
 					(unit 1)
@@ -7160,7 +7160,7 @@
 			(uuid "98d9e2b5-c52e-4547-ac9a-008bd60a54bf")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C17")
 					(unit 1)
@@ -7239,7 +7239,7 @@
 			(uuid "d78d2bad-76f0-4382-bdc4-741f7c2260a8")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR033")
 					(unit 1)
@@ -7319,7 +7319,7 @@
 			(uuid "1bb0a6af-70c7-45ac-a152-df09754a27b9")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "L2")
 					(unit 1)
@@ -7402,7 +7402,7 @@
 			(uuid "eecc8f3b-7d53-4168-afbc-0ed21f1f0404")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "U2")
 					(unit 1)
@@ -7481,7 +7481,7 @@
 			(uuid "52b629c2-d6d4-4c3a-bd86-116e190d8842")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR014")
 					(unit 1)
@@ -7560,7 +7560,7 @@
 			(uuid "1ec96128-b4a7-4ec6-b89c-467bb7b10eb9")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR01")
 					(unit 1)
@@ -7652,7 +7652,7 @@
 			(uuid "beee7a7e-6f9e-4ddb-9a16-244eafdf0452")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "U3")
 					(unit 1)
@@ -7734,7 +7734,7 @@
 			(uuid "619e74b3-146a-4891-819f-a2e25dc3859c")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "J2")
 					(unit 1)
@@ -7813,7 +7813,7 @@
 			(uuid "39538ca9-60a6-419a-bfbb-31d6f867a2a0")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C5")
 					(unit 1)
@@ -7892,7 +7892,7 @@
 			(uuid "fb7b2993-b642-4a92-86a8-1fa5e22ad0c1")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR06")
 					(unit 1)
@@ -7971,7 +7971,7 @@
 			(uuid "92e6be88-f6e1-458b-a936-f03873ebc481")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C15")
 					(unit 1)
@@ -8050,7 +8050,7 @@
 			(uuid "82abd168-b5c5-40a1-b555-99c4e9d4a63d")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C10")
 					(unit 1)
@@ -8129,7 +8129,7 @@
 			(uuid "a0190d66-0f2c-4749-aa17-52114956d4fd")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "R4")
 					(unit 1)
@@ -8211,7 +8211,7 @@
 			(uuid "017a234e-7478-4547-9a9b-5dba6e3b00d8")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "R1")
 					(unit 1)
@@ -8290,7 +8290,7 @@
 			(uuid "01e85a44-8e8a-49dd-b038-89c42b0771c4")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR021")
 					(unit 1)
@@ -8369,7 +8369,7 @@
 			(uuid "36e51b6b-6079-4d91-a64d-c93e6cd36070")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR022")
 					(unit 1)
@@ -8449,7 +8449,7 @@
 			(uuid "2d9a4f34-a70b-44cd-9a65-5cb575a81c2b")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "L3")
 					(unit 1)
@@ -8528,7 +8528,7 @@
 			(uuid "a0446c48-99fe-4dee-9875-19e7d425cbdd")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C4")
 					(unit 1)
@@ -8607,7 +8607,7 @@
 			(uuid "40ce74b5-7f56-4df0-b7dd-4e1e786af5e8")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "R8")
 					(unit 1)
@@ -8693,7 +8693,7 @@
 			(uuid "f850f49d-a710-400f-8da3-5890ffca7c9b")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "U4")
 					(unit 1)
@@ -8772,7 +8772,7 @@
 			(uuid "338b4066-cd50-4b08-b7f0-60ac703b517c")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C14")
 					(unit 1)
@@ -8851,7 +8851,7 @@
 			(uuid "81f1a9c9-5966-4a42-bf2b-03f6a633860b")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR030")
 					(unit 1)
@@ -8930,7 +8930,7 @@
 			(uuid "fa9bd290-7859-4c31-8989-bd242b4754ed")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "R6")
 					(unit 1)
@@ -9009,7 +9009,7 @@
 			(uuid "ad22706a-0303-4908-ab98-f77b6ef9e1b8")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR07")
 					(unit 1)
@@ -9089,7 +9089,7 @@
 			(uuid "c0319236-47c8-43f8-bc00-510148278993")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C1")
 					(unit 1)
@@ -9168,7 +9168,7 @@
 			(uuid "21d1dad9-91a2-4854-85c8-46aadfce7ef0")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR027")
 					(unit 1)
@@ -9247,7 +9247,7 @@
 			(uuid "81d55963-d9b3-4eef-a8fc-ee3c7437521a")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "R2")
 					(unit 1)
@@ -9348,7 +9348,7 @@
 			(uuid "e9f78fcf-3c88-4a9d-bff8-5c45abc8c98e")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "D1")
 					(unit 1)
@@ -9427,7 +9427,7 @@
 			(uuid "27461330-0f98-435b-b043-06063bcb61e8")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR031")
 					(unit 1)
@@ -9506,7 +9506,7 @@
 			(uuid "6a28f62b-9fba-45b3-ac53-39839c367e5a")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#FLG02")
 					(unit 1)
@@ -9585,7 +9585,7 @@
 			(uuid "fcb655e8-5f60-467e-9760-dcc62a4e8c5e")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "H1")
 					(unit 1)
@@ -9664,7 +9664,7 @@
 			(uuid "8effc1bf-82dc-484e-8388-a37ba6176d41")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C2")
 					(unit 1)
@@ -9746,7 +9746,7 @@
 			(uuid "b26f569f-efcd-4aa0-ad8f-5ae1024211e7")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "R7")
 					(unit 1)
@@ -9825,7 +9825,7 @@
 			(uuid "dd325830-f6b4-4e79-ad1d-dfbcc84dbb8f")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR028")
 					(unit 1)
@@ -9910,7 +9910,7 @@
 			(uuid "b1897168-3a8f-4f73-9bef-c9ee2c715810")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "J3")
 					(unit 1)
@@ -9992,7 +9992,7 @@
 			(uuid "c535a440-aa94-4332-a310-24ea4cfeb273")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "J4")
 					(unit 1)
@@ -10071,7 +10071,7 @@
 			(uuid "d87648b1-5f37-41eb-a3cc-27cdb830e1d4")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C12")
 					(unit 1)
@@ -10157,7 +10157,7 @@
 			(uuid "96b1255c-c863-4d1e-a504-c8725d32063d")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "Q1")
 					(unit 1)
@@ -10236,7 +10236,7 @@
 			(uuid "798f0bf2-2dd5-489b-9916-de5369a878c5")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR018")
 					(unit 1)
@@ -10315,7 +10315,7 @@
 			(uuid "a09e3f69-44fa-40ca-bc0b-9b7b934a83da")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR024")
 					(unit 1)
@@ -10395,7 +10395,7 @@
 			(uuid "4f528701-607d-4a0d-8c38-bec67fa0d221")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR05")
 					(unit 1)
@@ -10474,7 +10474,7 @@
 			(uuid "a9f48b17-a15d-455c-9b1d-587eb7ab651a")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR037")
 					(unit 1)
@@ -10554,7 +10554,7 @@
 			(uuid "fac28857-e50d-420c-b666-aa80ebdd82d5")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR08")
 					(unit 1)
@@ -10634,7 +10634,7 @@
 			(uuid "de995752-c7f9-4d57-88e6-6f56ef08f120")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR012")
 					(unit 1)
@@ -10713,7 +10713,7 @@
 			(uuid "651c5cd6-2bdb-4aeb-86c0-045fe408c85d")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C13")
 					(unit 1)
@@ -10792,7 +10792,7 @@
 			(uuid "80fce18d-13e0-4ff3-9f1d-02a5b5b697bc")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR023")
 					(unit 1)
@@ -10871,7 +10871,7 @@
 			(uuid "48867f19-5e0e-4de5-972b-cedf2714a3b7")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR034")
 					(unit 1)
@@ -10955,7 +10955,7 @@
 			(uuid "c2391f14-7f95-433d-8292-4fabb472b6f3")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "U1")
 					(unit 1)
@@ -11034,7 +11034,7 @@
 			(uuid "731183b3-11b5-40e7-a8ce-b1b495cc15ae")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#FLG01")
 					(unit 1)
@@ -11113,7 +11113,7 @@
 			(uuid "89e6bef9-1884-4101-bbc5-2bcc64773b21")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#FLG03")
 					(unit 1)
@@ -11192,7 +11192,7 @@
 			(uuid "83a9d085-1801-4eed-b5f9-5802a18a09f8")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C6")
 					(unit 1)
@@ -11271,7 +11271,7 @@
 			(uuid "745f5f36-ac54-42e4-a5cf-068a910dd1a1")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR025")
 					(unit 1)
@@ -11353,7 +11353,7 @@
 			(uuid "4df25b3e-4563-4b27-a09e-aeeaedeb0fb6")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "R5")
 					(unit 1)
@@ -11434,7 +11434,7 @@
 			(uuid "67bc65a4-20b0-4a8c-ae7e-4263393bb4d1")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "D3")
 					(unit 1)
@@ -11513,7 +11513,7 @@
 			(uuid "2a54ce4a-9481-4853-8fc8-a3a9dabbf16d")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR036")
 					(unit 1)
@@ -11612,7 +11612,7 @@
 			(uuid "d7e40b12-c1f4-4074-9a74-7ef662fa5fc6")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "K2")
 					(unit 1)
@@ -11691,7 +11691,7 @@
 			(uuid "323e3a84-ea6d-4c86-ad33-e469d0696089")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR010")
 					(unit 1)
@@ -11770,7 +11770,7 @@
 			(uuid "e82bc783-b8a7-444c-bd92-66a19304b1d8")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C3")
 					(unit 1)
@@ -11849,7 +11849,7 @@
 			(uuid "7305db52-65ce-4be9-ae02-48f3bed30652")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C16")
 					(unit 1)
@@ -11930,7 +11930,7 @@
 			(uuid "02ccf776-d02b-4767-8946-4da2f0781876")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "J5")
 					(unit 1)
@@ -12031,7 +12031,7 @@
 			(uuid "dff59548-f546-43ed-8777-2f7a7ed2a888")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "D4")
 					(unit 1)
@@ -12110,7 +12110,7 @@
 			(uuid "55bc6f27-c667-4bcb-a657-26a65eda2a06")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR015")
 					(unit 1)
@@ -12189,7 +12189,7 @@
 			(uuid "bccfe48f-9609-4e7c-9939-23b092de48a5")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR019")
 					(unit 1)
@@ -12268,7 +12268,7 @@
 			(uuid "63192083-fde5-407a-a052-4c0512602886")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "C9")
 					(unit 1)
@@ -12347,7 +12347,7 @@
 			(uuid "71ba63c8-4c63-40fb-8271-868c784d7186")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "#PWR017")
 					(unit 1)
@@ -12446,7 +12446,7 @@
 			(uuid "12f0577a-804f-4a9b-96e4-8c393f1d7b0c")
 		)
 		(instances
-			(project "SDR-TR-Switch"
+			(project "SDR-Breakout"
 				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
 					(reference "K3")
 					(unit 1)

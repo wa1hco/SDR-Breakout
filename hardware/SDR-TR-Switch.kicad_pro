@@ -595,9 +595,6 @@
       "/RF_rx_xcvr": [
         "RF"
       ],
-      "/RF_thru": [
-        "RF"
-      ],
       "GND": [
         "RF"
       ],
@@ -846,7 +843,7 @@
         "uuid": "d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR27-70,C5-21,D1-2,D5-7,H1,J3-4,J6,J11-16,K4-6,K9-11,L1-4,Q1-2,R1-14,U1-6",
+    "used_designators": "#FLG1-3,#PWR1-71,C1-21,D1-8,H1,J1-6,J11-16,K1-6,K9-11,L1-4,Q1-2,R1-14,U1-6",
     "variants": []
   },
   "sheets": [

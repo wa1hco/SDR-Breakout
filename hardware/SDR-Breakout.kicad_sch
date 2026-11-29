@@ -4206,16 +4206,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 74.93) (xy 124.46 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2bce26fd-5d8a-4351-9988-80ce8cdc3712")
-	)
-	(wire
-		(pts
 			(xy 254 25.4) (xy 254 36.83)
 		)
 		(stroke
@@ -4366,7 +4356,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 106.68) (xy 124.46 86.36)
+			(xy 124.46 106.68) (xy 124.46 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4536,7 +4526,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 81.28) (xy 124.46 80.01)
+			(xy 124.46 72.39) (xy 124.46 76.2)
 		)
 		(stroke
 			(width 0)
@@ -5231,8 +5221,8 @@
 		(dnp no)
 		(polyline
 			(pts
-				(xy 115.57 64.77) (xy 115.57 74.93) (xy 130.81 74.93) (xy 203.2 74.5728) (xy 203.2 83.82) (xy 207.01 83.82)
-				(xy 207.01 72.0725) (xy 207.01 64.77)
+				(xy 115.57 60.96) (xy 115.57 78.74) (xy 115.57 78.74) (xy 203.2 78.74) (xy 203.2 83.82) (xy 205.74 83.82)
+				(xy 205.74 71.12) (xy 205.74 60.96)
 			)
 			(stroke
 				(width 0)
@@ -5549,88 +5539,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L_Small")
-		(at 124.46 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "07c90732-9c29-4764-858d-83f16fd138e7")
-		(property "Reference" "L1"
-			(at 125.73 76.1999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u"
-			(at 125.73 78.7399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_Coilcraft_1008HQ_2520Metric"
-			(at 124.46 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Inductor, small symbol"
-			(at 124.46 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8a7c1854-d5d3-4b35-b9cf-099290ba1753")
-		)
-		(pin "1"
-			(uuid "68c26fac-f6e1-4aa0-bd00-f16e8d0ed3ab")
-		)
-		(instances
-			(project "SDR-Breakout"
-				(path "/d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
-					(reference "L1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 44.45 88.9 0)
 		(unit 1)
@@ -5795,7 +5703,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 124.46 83.82 0)
+		(at 124.46 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5806,7 +5714,7 @@
 		(fields_autoplaced yes)
 		(uuid "0b3bd8b1-d698-4396-b931-dfcc23784ac6")
 		(property "Reference" "R9"
-			(at 127 82.5499 0)
+			(at 127 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5817,7 +5725,7 @@
 			)
 		)
 		(property "Value" "68 1W"
-			(at 127 85.0899 0)
+			(at 127 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5828,7 +5736,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
-			(at 124.46 83.82 0)
+			(at 124.46 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5839,7 +5747,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 83.82 0)
+			(at 124.46 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5850,7 +5758,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 124.46 83.82 0)
+			(at 124.46 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

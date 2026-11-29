@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
-%TF.CreationDate,2026-11-28T13:26:06-05:00*%
-%TF.ProjectId,SDR-TR-Switch,5344522d-5452-42d5-9377-697463682e6b,rev?*%
+%TF.CreationDate,2026-11-28T13:56:23-05:00*%
+%TF.ProjectId,SDR-Breakout,5344522d-4272-4656-916b-6f75742e6b69,rev?*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Soldermask,Bot*%
 %TF.FilePolarity,Negative*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.8) date 2026-11-28 13:26:06*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-11-28 13:56:23*
 %MOMM*%
 %LPD*%
 G01*

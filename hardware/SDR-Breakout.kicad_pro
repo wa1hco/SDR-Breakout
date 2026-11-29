@@ -598,6 +598,15 @@
       "GND": [
         "RF"
       ],
+      "Net-(C10-Pad2)": [
+        "RF"
+      ],
+      "Net-(C12-Pad2)": [
+        "RF"
+      ],
+      "Net-(D5-A)": [
+        "RF"
+      ],
       "Net-(J2-In)": [
         "RF"
       ],
@@ -605,6 +614,15 @@
         "RF"
       ],
       "Net-(U3-PORT2)": [
+        "RF"
+      ],
+      "Net-(U3-SUM)": [
+        "RF"
+      ],
+      "Net-(U4-RF-IN)": [
+        "RF"
+      ],
+      "Net-(U4-RF-OUT{slash}DC)": [
         "RF"
       ]
     },

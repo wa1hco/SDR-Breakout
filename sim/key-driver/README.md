@@ -8,7 +8,49 @@ the V1-r1 rework).
 Required behaviour: KEY/ open = relays energized (RX). KEY/ pulled to ground = relays released (TX).
 No power = relays released.
 
+## Open it in KiCad 10 (recommended, no LTspice needed)
+
+The same circuit as a standalone KiCad project, separate from the board project:
+`sim/key-driver/kicad/key-driver-sim.kicad_pro` (the schematic is `key-driver-sim.kicad_sch`; `key-driver-sim.png` is a picture of it).
+
+1. Start KiCad 10, File > Open Project, pick `key-driver-sim.kicad_pro`, then double-click the schematic. It uses the models in `../key-driver.lib`, so keep the folder layout.
+2. In the schematic editor choose **Inspect > Simulator** (or the simulator button in the top toolbar). KiCad takes the `.tran 1u 40m 0 2u` text on the sheet as the first analysis. If it does not appear, use Simulation > New Analysis Tab (Ctrl+N), choose Transient, and enter 40m.
+3. Press Run (Simulation > Run Simulation, or R).
+4. Probe: the nets are labelled **KEY, G2, G1, RLY, +5V** (also CTL, the radio PTT pulse, and RLC, the coil supply after the sense source). Use the probe tool from the simulator toolbar and click a wire in the schematic, or pick signals in the list on the right. `I(V3)` is the total coil current (V3 is a 0 V sense source). Click a part's pin with the probe to plot that part's current. The `.meas` lines in the schematic print `t_rel` (release time, KEY/ edge to coil current under 10 %) and `t_op` in the output log.
+5. Change values:
+   - The recommended set is on by default. In the `.param` text on the sheet, set `REC=0` for V2 as drawn (R11 1k, R10 1k, C3 1n, no D6, no flyback resistor).
+   - Double-click a part (R11, R10, C3, ...) to edit it. Parts show names like `{P_R11}` so they follow the `.param` text. Type a number there to override it.
+   - Edit the `.param` text itself by double-clicking it. Supply `VSUP`, radio saturation `VSAT`, series `RSAT`, temperature `TJ`, coil inductance `LCOIL` are all there.
+   - Simulation > Tune (the tuning tool) can sweep a part value.
+6. The radio is the PTT pulse V1 closing switch S1, which pulls KEY/ to ground through V2 (Vce sat) and R21. Edit V1 (double-click) for another PTT timing.
+
+Every symbol, pin, wire, label and text is on the 50 mil (1.27 mm) grid, so wires and parts move and snap normally.
+
+Checked headless with `kicad-cli` 10.0.8 (the KiCad window was not opened):
+
+| Check | Result |
+|---|---|
+| `kicad-cli sch export netlist --format spice` | netlist produced, 58 symbols, no annotation warnings |
+| `kicad-cli sch erc` (SPICE model check on) | 0 errors, 0 warnings |
+| Grid check of every coordinate in the `.kicad_sch` | 0 off-grid (58 symbols, 101 pins, 172 wire ends, 35 junctions, 11 labels, 11 texts) |
+| ngspice on that netlist, REC=1, release time `t_rel` | 217.1 us (the `.cir` gives 216.0 us) |
+| operate time `t_op` | 117.5 us (117.5 us) |
+| coil current in RX | 61.70 mA (61.70 mA) |
+| KEY/ release / operate thresholds (slow ramp) | 1.987 V / 2.017 V (1.987 V / 2.017 V) |
+| min +5V rail, min /RLY | 3.39 V, -4.75 V (3.39 V, -4.75 V) |
+| REC=0, V2 as drawn: coil current keyed (15 ms) | 61.78 mA, never releases, same as `key-driver.cir` |
+
+Limits of the KiCad version:
+- It holds the transient circuit only. The abuse, corner and sweep runs (ESD, surge, DC abuse, Vth corners, flyback options, zener) stay in `run_sweeps.py` and `results.txt`.
+- The radio is a switch plus Vce(sat) and series R. The pull-up variants of the radio model in `key-driver.lib` (`RADIO_KEY` subcircuit) are not drawn.
+- KiCad cannot give a 3-pin MOSFET symbol a body connection, so Q1 and Q2 use `Sim.Pins = D=D G=G S=S S=B`, tying the bulk to the source like the `.cir`.
+- The `.include` path for `key-driver.lib` is resolved to an absolute path when the netlist is exported, on your machine.
+- ngspice reports "gmin stepping failed" warnings in the log at start and then converges with source stepping. The results match the `.cir`.
+- I could not run the KiCad GUI here (no GUI on your desktop was allowed). The simulator window, the `.tran` pick-up and the probe clicks follow the KiCad 10 manual and were not seen on screen.
+
 ## Open it in LTspice (no command line)
+
+Every part, pin, wire, flag and text in `key-driver.asc` is on the 16-unit LTspice grid (checked by a script, 0 off-grid), so it snaps normally. If you rearrange it, save your own copy.
 
 1. Open LTspice from its desktop launcher (LTspice XVII 17.0.37.0 under Wine on desktop-jeff).
 2. File > Open and pick `key-driver.asc` from this folder. Keep all the files in this folder together:

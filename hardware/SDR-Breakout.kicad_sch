@@ -7,9 +7,9 @@
 	(title_block
 		(title "SDR Breakout")
 		(date "2026-12-05")
-		(rev "V1-r1")
+		(rev "V2")
 		(company "Jeff Millar, WA1HCO")
-		(comment 1 "V1 as fabbed plus KEY/ polarity rework; see hardware/REWORK.md")
+		(comment 1 "Successor to V1; KEY/ inverter to be designed in")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_Coaxial"

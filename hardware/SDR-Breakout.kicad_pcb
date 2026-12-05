@@ -7,6 +7,13 @@
 		(legacy_teardrops no)
 	)
 	(paper "USLetter")
+	(title_block
+		(title "SDR Breakout")
+		(date "2026-12-05")
+		(rev "V1-r1")
+		(company "Jeff Millar, WA1HCO")
+		(comment 1 "V1 as fabbed plus KEY/ polarity rework; see hardware/REWORK.md")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" signal)
@@ -10353,8 +10360,8 @@
 		(layer "B.Cu")
 		(uuid "04960148-9744-4b90-90e7-080d69c743f2")
 		(at 183.625 85.575)
-		(descr "BNC female PCB mount 4 pin straight chassis connector http://www.te.com/usa-en/product-1-1478204-0.html")
-		(tags "BNC female PCB mount 4 pin straight chassis connector ")
+		(descr "UHF SO-239 female panel-mount chassis connector (PL-259 mating), center pin through-hole with ground pads")
+		(tags "UHF SO-239 female panel chassis connector PL-259")
 		(property "Reference" "J5"
 			(at -3.7 11.6 0)
 			(layer "B.SilkS")
@@ -10972,8 +10979,8 @@
 		(layer "B.Cu")
 		(uuid "4a17b417-f70d-42fd-b554-f188a378b1cd")
 		(at 110.95 85.575)
-		(descr "BNC female PCB mount 4 pin straight chassis connector http://www.te.com/usa-en/product-1-1478204-0.html")
-		(tags "BNC female PCB mount 4 pin straight chassis connector ")
+		(descr "UHF SO-239 female panel-mount chassis connector (PL-259 mating), center pin through-hole with ground pads")
+		(tags "UHF SO-239 female panel chassis connector PL-259")
 		(property "Reference" "J1"
 			(at -3.7 11.6 0)
 			(layer "B.SilkS")
@@ -12406,45 +12413,6 @@
 				(bold yes)
 			)
 			(justify bottom mirror)
-		)
-	)
-	(gr_text "HF Mux"
-		(at 173.075 196.25 0)
-		(layer "Cmts.User")
-		(uuid "62ecb744-e391-47e5-9fed-ea7e8e7b014f")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "April 17, 2026"
-		(at 189.65 199.75 0)
-		(layer "Cmts.User")
-		(uuid "772fc15e-4b48-4cf5-9aea-aa409b934a64")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "V3.2"
-		(at 252.6 199.875 0)
-		(layer "Cmts.User")
-		(uuid "88891230-3325-4170-bbfe-2fe7709baad4")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
 		)
 	)
 	(gr_text "X"

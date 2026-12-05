@@ -4,6 +4,13 @@
 	(generator_version "10.0")
 	(uuid "d2a8dc25-3838-46c3-afb5-ecb8e9e38910")
 	(paper "A4")
+	(title_block
+		(title "SDR Breakout")
+		(date "2026-12-05")
+		(rev "V1-r1")
+		(company "Jeff Millar, WA1HCO")
+		(comment 1 "V1 as fabbed plus KEY/ polarity rework; see hardware/REWORK.md")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_Coaxial"
 			(pin_names
@@ -3987,16 +3994,6 @@
 		)
 		(uuid "05ceb6ac-7736-422b-a116-64a2b254469e")
 	)
-	(text "V3.5-rework-1"
-		(exclude_from_sim no)
-		(at 277.114 193.294 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "32d01622-2000-4355-a3ae-92f626463e38")
-	)
 	(text "Transceiver\n+14 dB"
 		(exclude_from_sim no)
 		(at 25.654 74.168 0)
@@ -4017,7 +4014,7 @@
 		)
 		(uuid "7427f113-7292-4d0b-b3d0-3a9517549489")
 	)
-	(text "V3.5-rework-1"
+	(text "V1-r1 rework"
 		(exclude_from_sim no)
 		(at 125.222 165.862 0)
 		(effects

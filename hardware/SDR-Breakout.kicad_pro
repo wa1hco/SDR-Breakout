@@ -629,31 +629,7 @@
     "netclass_patterns": [
       {
         "netclass": "Signal",
-        "pattern": "/Ch1_Thu"
-      },
-      {
-        "netclass": "Signal",
-        "pattern": "/Ch*"
-      },
-      {
-        "netclass": "Signal",
         "pattern": "/RF*"
-      },
-      {
-        "netclass": "Signal",
-        "pattern": "/RLY4"
-      },
-      {
-        "netclass": "Signal",
-        "pattern": "/RLY3"
-      },
-      {
-        "netclass": "Signal",
-        "pattern": "/RLY2"
-      },
-      {
-        "netclass": "Signal",
-        "pattern": "/RLY1"
       },
       {
         "netclass": "Signal",
@@ -678,10 +654,6 @@
       {
         "netclass": "RF",
         "pattern": "/RF_rx_ant"
-      },
-      {
-        "netclass": "RF",
-        "pattern": "/RF_rx_scvr"
       },
       {
         "netclass": "RF_power",

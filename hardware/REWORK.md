@@ -4,7 +4,7 @@
 |---|---|
 | Board version | **V3.5** (git tag `V3.5`, commit `da02870`, the version sent to JLCPCB for assembly) |
 | Branch | `V3.5-rework` (as-reworked board; the real fix goes into V3.6 on `main`) |
-| Issue | ISSUE_LINK_PLACEHOLDER |
+| Issue | none opened yet (add link here) |
 | Status | **Plan only. Nothing here has been done on a board yet.** Items marked **verify on bench** are unconfirmed. |
 
 Reference designators and coordinates below come from the V3.5 `.kicad_sch` /

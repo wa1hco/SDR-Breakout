@@ -1,0 +1,76 @@
+* SDR Breakout V2 KEY/ input and relay driver (same circuit as V1-r1 rework), ngspice translation of key-driver.asc
+* Run with:  ngspice -b key-driver.cir     (from this folder)
+.include key-driver.lib
+
+* ---- values from SDR-Breakout.kicad_sch on branch V2 (reference designators in the names)
+.param P_R4=1k P_C3=1n P_R11=1k P_R10=1k P_R8=10k P_CSS=1p
+* ---- supply at J4 and conditions
+.param VSUP=13.8 RSUP=0.1 TJ=27
+* ---- radio key output model
+.param VPU=0 RPUR=1G VSAT=0.3 RSAT=1 RLK=1G CCAB=200p
+* ---- abuse injection (off by default): DC through RAB, ESD current IESD_PK amps
+.param VAB=0 RAB=1G IESD_PK=0
+* ---- flyback options: RF in series with D4; FLY=1 adds the zener VZ
+.param RF=1m FLY=0 VZ=12
+* ---- optional diode in the Q2 source (D6ON=1 fits it, 0 shorts it)
+.param D6ON=0
+* ---- device corners
+.param VTH2=1.7 TCV2=-4.5m KP2=0.12 VTH1=-0.9 TCV1=2m KP1=4.07
+.param VDO=1.7 VREG=5 LCOIL=60m RCOIL=237
+
+* ---- power input J4 -> D1 -> 12 V rail
+V12 src 0 {VSUP}
+RSUP src j4 {RSUP}
+D1 j4 n12 SS34
+D2 0 n12 SMAJ15
+C2 n12 0 100n
+C4 n12 0 330n
+C5 n12 0 330n
+XU2 n12 v5 0 L78L05 VSET={VREG} VDO={VDO}
+C7 v5 0 100n
+
+* ---- radio and J3 cable
+XRAD key 0 ctl RADIO_KEY VPU={VPU} RPUR={RPUR} VSAT={VSAT} RSAT={RSAT} RLK={RLK}
+VCTL ctl 0 PULSE(0 1 8m 1u 1u 14m 40m)
+CCAB key 0 {CCAB}
+VAB abx 0 {VAB}
+RAB abx key {RAB}
+IESD 0 key PWL(0 0 30m 0 30.000001m {IESD_PK} 30.00003m {IESD_PK*0.5} 30.00006m {IESD_PK*0.27} 30.0002m 0)
+
+* ---- KEY/ input filter, Q2 inverter, Q1 high-side switch
+D3 0 key SMAJ8
+R4 key g2 {P_R4}
+C3 g2 0 {P_C3}
+R11 v5 g2 {P_R11}
+MQ2 q2d g2 q2s q2s NQ2 W=100u L=100u
+D6 q2s 0 D1N4148
+RQS q2s 0 {1m+1e9*D6ON}
+R10 q2d g1 {P_R10}
+R8 v5 g1 {P_R8}
+CSS g1 v5 {P_CSS}
+MQ1 rly g1 v5 v5 PQ1 W=100u L=100u
+
+* ---- relay coils (VIC is a 0 V current sense), bypass caps and flyback
+VIC rly rlc 0
+XK1 rlc 0 G6K_5V RC={RCOIL} LC={LCOIL}
+XK2 rlc 0 G6K_5V RC={RCOIL} LC={LCOIL}
+XK3 rlc 0 G6K_5V RC={RCOIL} LC={LCOIL}
+C1 rly 0 100n
+C9 rly 0 100n
+C16 rly 0 100n
+C17 rly 0 100n
+D4 0 fk SS34
+DZ fz fk DZEN
+RBYP fk fz {1m+1e9*FLY}
+RFLY fz rly {RF}
+
+* ---- probes (helper nodes for .meas and plotting)
+BVGS1 vgs1 0 V=V(g1,v5)
+BVDS1 vds1 0 V=V(rly,v5)
+
+* ---- default analysis: RX, keyed (TX) at 8 ms, back to RX at 22 ms, ESD hit at 30 ms
+.tran 1u 40m 0 2u
+.meas tran t_rel TRIG v(ctl) val=0.5 rise=1 TARG i(VIC) val=6.3m fall=1
+.meas tran t_op TRIG v(ctl) val=0.5 fall=1 TARG v(rly) val=4.0 rise=1
+.meas tran vds_q1_min MIN v(vds1)
+.end

@@ -1,0 +1,84 @@
+* key-driver.lib -- device models for the SDR Breakout KEY/ input and relay driver
+* Works in LTspice (XVII or later) and ngspice. Parameters TJ, VTH2, TCV2, KP2, VTH1, TCV1, KP1
+* come from the .param block in key-driver.asc / key-driver.cir (this file cannot run alone).
+*
+* ASSUMPTIONS: these are hand-built behavioral models fitted to datasheet numbers, not vendor
+* SPICE models. Values marked (typ) are typical, (max/min) are datasheet limits.
+
+* ---------------------------------------------------------------- Q2 2N7002 (SOT-23, Diodes/onsemi)
+* Vgs(th) 1.0 to 2.5 V (use VTH2), Rds(on) about 3 ohm (typ) at Vgs = 5 V incl. Rd+Rs, Ciss 50 pF,
+* Crss 5 pF, Coss 25 pF.  W = L = 100u is assumed on the instance so KP is the whole transconductance.
+* Vto moves by TCV2 per degree C, KP follows T^-1.5.
+* Level 1 has no subthreshold current, so Vto is set 0.08 V BELOW the datasheet Vgs(th) (which is
+* defined at Id = 250 uA).  That puts the 50 uA conduction point, the one that matters because R8 pulls
+* the Q1 gate up, about where a real part has it.
+.model NQ2 NMOS(Level=1 Vto={VTH2-0.08+TCV2*(TJ-27)} Kp={KP2*(300.15/(TJ+273.15))**1.5} Lambda=0.02
++ Rd=0.5 Rs=0.5 Cgso=4e-7 Cgdo=5e-8 Cbd=20p Is=2e-12)
+
+* ---------------------------------------------------------------- Q1 AO3401A (SOT-23 P-FET, AOS)
+* Vgs(th) -0.5 / -0.9 / -1.3 V, Rds(on) about 60 mohm at Vgs = -4.5 V, Vgs max +/-12 V, Vds max -30 V,
+* Ciss about 645 pF, Crss about 75 pF (from memory of the datasheet, check before trusting the timing).
+.model PQ1 PMOS(Level=1 Vto={VTH1+TCV1*(TJ-27)} Kp={KP1*(300.15/(TJ+273.15))**1.5} Lambda=0.01
++ Rd=5m Rs=5m Cgso=5.7e-6 Cgdo=7.5e-7 Cbd=100p Is=1e-11)
+
+* ---------------------------------------------------------------- D1, D4 SS34 (3 A, 40 V Schottky)
+* Vf about 0.25 V at 70 mA, about 0.45 V at 3 A, Cj about 250 pF.
+.model SS34 D(Is=7e-6 N=1.05 Rs=0.03 Cjo=250p M=0.5 Vj=0.4 BV=40 IBV=0.5m)
+
+* ---------------------------------------------------------------- D3 SMAJ8.0A (400 W unidirectional TVS)
+* Vrwm 8.0 V, Vbr 8.89 to 9.83 V at 1 mA (model: 9.4 V), Vc 13.6 V at Ipp 29.4 A, Cj about 600 pF.
+* NBV softens the knee so about 1.5 uA flows at 8 V.  The cathode is the KEY/ side.
+.model SMAJ8 D(Is=1e-9 N=1.2 Rs=0.105 BV=9.4 IBV=1m NBV=4 Cjo=600p M=0.5 Vj=0.7)
+
+* ---------------------------------------------------------------- D2 SMAJ15A (400 W unidirectional TVS on the 12 V rail)
+* Vrwm 15 V, Vbr 16.7 to 18.5 V at 1 mA (model: 17.6 V), Vc 24.4 V at Ipp 16.4 A.
+.model SMAJ15 D(Is=1e-9 N=1.2 Rs=0.35 BV=17.6 IBV=1m NBV=4 Cjo=300p M=0.5 Vj=0.7)
+
+* ---------------------------------------------------------------- optional D6 in the Q2 source (1N4148 or one half of a BAV99)
+* Vf about 0.55 V at 0.5 mA, tempco -2 mV/C (carried in Is).
+.model D1N4148 D(Is={2.5e-9*exp(0.0442*(TJ-27))} N=1.75 Rs=0.6 Cjo=4p M=0.4 Vj=0.6 BV=75 IBV=5u)
+
+* ---------------------------------------------------------------- optional flyback zener (series with D4)
+.model DZEN D(Is=1e-12 N=1 Rs=8 BV={VZ} IBV=5m Cjo=50p)
+
+* ---------------------------------------------------------------- switch used inside RADIO_KEY
+.model SWK SW(Ron=1m Roff=1G Vt=0.5 Vh=0)
+
+* ---------------------------------------------------------------- U2 L78L05ABUTR (ST, SOT-89), behavioral
+* Output = min(VSET, Vin - VDO).  VSET 4.8 to 5.2 V (25 C), dropout 1.7 V typ / 2.0 V max at 40 mA,
+* quiescent 6 mA max, Iout limit modeled at ILIM, abs max Vin 30 V.  Load regulation RO (60 mV per 100 mA).
+* RSNK: the output cannot sink current like a source, it only leaks into the internal divider.
+* BIL makes the input current equal the output current (a series regulator).
+* Thermal shutdown and Tj are NOT modeled; the dissipation is computed in post processing.
+.subckt L78L05 in out gnd params: VSET=5 VDO=1.7 IQ=5m RO=0.6 ILIM=0.25 RSNK=5k
+BVT vt gnd V=min({VSET},max(V(in,gnd)-{VDO},0))
+BOUT gnd out I=min(max((V(vt,gnd)-V(out,gnd))/{RO},(V(vt,gnd)-V(out,gnd))/{RSNK}),{ILIM})
+BIQ in gnd I={IQ}*max(min(V(in,gnd)/3,1),0)
+BIL in gnd I=min(max((V(vt,gnd)-V(out,gnd))/{RO},(V(vt,gnd)-V(out,gnd))/{RSNK}),{ILIM})
+.ends L78L05
+
+* ---------------------------------------------------------------- K1..K3 Omron G6K-2F-Y 5 VDC coil
+* Datasheet: 21.1 mA, 237 ohm +/-10 % at 23 C, must operate <= 80 % (4.0 V), must release >= 10 % (0.5 V),
+* operate 3 ms max (1.4 typ), release 3 ms max (1.3 typ).  Inductance is NOT in the datasheet:
+* LC is an ASSUMPTION (60 mH).  Copper tempco 0.39 %/C is applied to the coil resistance.
+.subckt G6K_5V a b params: RC=237 LC=60m
+RCOIL a m {RC*(1+0.0039*(TJ-23))}
+LCOIL m b {LC}
+.ends G6K_5V
+
+* ---------------------------------------------------------------- radio key output (J3 tip)
+* ASSUMED model, the real radio output is not known.  ctl low = idle (PTT off, KEY/ not grounded),
+* ctl high = keyed (PTT on, KEY/ pulled to ground).
+*   idle : pull-up source VPU through RPUR (RPUR = 1G means open collector with no pull-up)
+*   keyed: sink to ground = VSAT (Vce(sat) or contact voltage) in series with RSAT (on-resistance,
+*          contact or cable resistance).  RLK is an extra leakage resistor to ground in both states.
+.subckt RADIO_KEY out gnd ctl params: VPU=0 RPUR=1G VSAT=0 RSAT=0.5 RLK=1G
+BINV ctln gnd V=1-V(ctl,gnd)
+VPUS pu gnd {VPU}
+RPUP pu pm {RPUR}
+SPU pm out ctln gnd SWK
+VSATS sa gnd {VSAT}
+RSATR sa sm {RSAT}
+SSK out sm ctl gnd SWK
+RLEAK out gnd {RLK}
+.ends RADIO_KEY

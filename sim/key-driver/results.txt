@@ -1,0 +1,176 @@
+====================================================================== 
+1. KEY/ switching thresholds (stiff source on KEY/, no radio)
+======================================================================
+V2 as drawn (R11=1k, R10=1k)   typ      release below none (never crosses)   operate above none (never crosses)   sink current at release n/a
+V2 as drawn (R11=1k, R10=1k)   TXworst  release below none (never crosses)   operate above none (never crosses)   sink current at release n/a
+V2 as drawn (R11=1k, R10=1k)   RXworst  release below 0.353 V                operate above 0.388 V                sink current at release 2.321 mA
+V2, R11=22k                    typ      release below 1.506 V                operate above 1.510 V                sink current at release 0.152 mA
+V2, R11=22k                    TXworst  release below 0.562 V                operate above 0.569 V                sink current at release 0.193 mA
+V2, R11=22k                    RXworst  release below 2.566 V                operate above 2.573 V                sink current at release 0.106 mA
+Recommended                    typ      release below 2.006 V                operate above 2.015 V                sink current at release 0.130 mA
+Recommended                    TXworst  release below 0.939 V                operate above 0.953 V                sink current at release 0.176 mA
+Recommended                    RXworst  release below 3.186 V                operate above 3.193 V                sink current at release 0.079 mA
+threshold vs R11, D6ON=0 typ      ['1k:none', '2.2k:0.14', '4.7k:0.95', '10k:1.32', '22k:1.51', '47k:1.59', '100k:1.63']
+threshold vs R11, D6ON=0 TXworst  ['1k:none', '2.2k:none', '4.7k:-0.15', '10k:0.33', '22k:0.56', '47k:0.67', '100k:0.71']
+threshold vs R11, D6ON=0 RXworst  ['1k:0.35', '2.2k:1.62', '4.7k:2.18', '10k:2.44', '22k:2.57', '47k:2.62', '100k:2.65']
+threshold vs R11, D6ON=1 typ      ['1k:-0.72', '2.2k:0.84', '4.7k:1.53', '10k:1.85', '22k:2.01', '47k:2.08', '100k:2.11']
+threshold vs R11, D6ON=1 TXworst  ['1k:none', '2.2k:-0.65', '4.7k:0.29', '10k:0.73', '22k:0.94', '47k:1.03', '100k:1.08']
+threshold vs R11, D6ON=1 RXworst  ['1k:1.53', '2.2k:2.48', '4.7k:2.90', '10k:3.09', '22k:3.19', '47k:3.23', '100k:3.25']
+
+====================================================================== 
+2. Driver types: result and margin (TX: threshold(TX worst) - KEY/ low level; RX: KEY/ idle level - threshold(RX worst))
+======================================================================
+V2 as drawn (R11=1k, R10=1k)   Open collector, Vce(sat) 0.1 V     FAIL  TX margin n/a (no TX state exists)  RX margin +4.57 V  [worst TX coil V 4.96, worst RX coil V 4.95]
+V2 as drawn (R11=1k, R10=1k)   Open collector, Vce(sat) 0.3 V     FAIL  TX margin n/a (no TX state exists)  RX margin +4.57 V  [worst TX coil V 4.96, worst RX coil V 4.95]
+V2 as drawn (R11=1k, R10=1k)   Open collector, Vce(sat) 0.7 V     FAIL  TX margin n/a (no TX state exists)  RX margin +4.57 V  [worst TX coil V 4.96, worst RX coil V 4.95]
+V2 as drawn (R11=1k, R10=1k)   Contact closure, 0.1 ohm           FAIL  TX margin n/a (no TX state exists)  RX margin +4.57 V  [worst TX coil V 4.96, worst RX coil V 4.95]
+V2 as drawn (R11=1k, R10=1k)   Pull-up 5 V / 10k, sink 0.3 V      FAIL  TX margin n/a (no TX state exists)  RX margin +4.57 V  [worst TX coil V 4.96, worst RX coil V 4.95]
+V2 as drawn (R11=1k, R10=1k)   Pull-up 8 V / 10k, sink 0.3 V      FAIL  TX margin n/a (no TX state exists)  RX margin +5.07 V  [worst TX coil V 4.96, worst RX coil V 4.95]
+V2 as drawn (R11=1k, R10=1k)   Pull-up 13.8 V / 10k, sink 0.3 V   FAIL  TX margin n/a (no TX state exists)  RX margin +6.04 V  [worst TX coil V 4.96, worst RX coil V 4.95]
+V2 as drawn (R11=1k, R10=1k)   Pull-up 13.8 V / 1k, sink 0.7 V    FAIL  TX margin n/a (no TX state exists)  RX margin +9.09 V  [worst TX coil V 4.96, worst RX coil V 4.95]
+V2, R11=22k                    Open collector, Vce(sat) 0.1 V     PASS  TX margin +0.46 V  RX margin +2.38 V  [worst TX coil V 0.00, worst RX coil V 4.95]
+V2, R11=22k                    Open collector, Vce(sat) 0.3 V     PASS  TX margin +0.26 V  RX margin +2.38 V  [worst TX coil V 0.00, worst RX coil V 4.95]
+V2, R11=22k                    Open collector, Vce(sat) 0.7 V     FAIL  TX margin -0.14 V  RX margin +2.38 V  [worst TX coil V 4.96, worst RX coil V 4.95]
+V2, R11=22k                    Contact closure, 0.1 ohm           PASS  TX margin +0.56 V  RX margin +2.38 V  [worst TX coil V 0.00, worst RX coil V 4.95]
+V2, R11=22k                    Pull-up 5 V / 10k, sink 0.3 V      PASS  TX margin +0.26 V  RX margin +2.41 V  [worst TX coil V 0.00, worst RX coil V 4.95]
+V2, R11=22k                    Pull-up 8 V / 10k, sink 0.3 V      PASS  TX margin +0.26 V  RX margin +4.50 V  [worst TX coil V 0.00, worst RX coil V 4.95]
+V2, R11=22k                    Pull-up 13.8 V / 10k, sink 0.3 V   PASS  TX margin +0.26 V  RX margin +6.69 V  [worst TX coil V 0.00, worst RX coil V 4.95]
+V2, R11=22k                    Pull-up 13.8 V / 1k, sink 0.7 V    FAIL  TX margin -0.14 V  RX margin +6.97 V  [worst TX coil V 4.96, worst RX coil V 4.95]
+Recommended                    Open collector, Vce(sat) 0.1 V     PASS  TX margin +0.84 V  RX margin +1.76 V  [worst TX coil V 0.00, worst RX coil V 4.94]
+Recommended                    Open collector, Vce(sat) 0.3 V     PASS  TX margin +0.64 V  RX margin +1.76 V  [worst TX coil V 0.00, worst RX coil V 4.94]
+Recommended                    Open collector, Vce(sat) 0.7 V     PASS  TX margin +0.24 V  RX margin +1.76 V  [worst TX coil V 0.00, worst RX coil V 4.94]
+Recommended                    Contact closure, 0.1 ohm           PASS  TX margin +0.94 V  RX margin +1.76 V  [worst TX coil V 0.00, worst RX coil V 4.94]
+Recommended                    Pull-up 5 V / 10k, sink 0.3 V      PASS  TX margin +0.64 V  RX margin +1.79 V  [worst TX coil V 0.00, worst RX coil V 4.94]
+Recommended                    Pull-up 8 V / 10k, sink 0.3 V      PASS  TX margin +0.64 V  RX margin +3.88 V  [worst TX coil V 0.00, worst RX coil V 4.94]
+Recommended                    Pull-up 13.8 V / 10k, sink 0.3 V   PASS  TX margin +0.64 V  RX margin +6.07 V  [worst TX coil V 0.00, worst RX coil V 4.94]
+Recommended                    Pull-up 13.8 V / 1k, sink 0.7 V    PASS  TX margin +0.24 V  RX margin +6.35 V  [worst TX coil V 0.00, worst RX coil V 4.94]
+V2 as drawn (R11=1k, R10=1k)   typ      min RX leakage resistance 1000 ohm (5000.0 uA at 5 V), max TX series resistance n/a (never releases)
+V2 as drawn (R11=1k, R10=1k)   TXworst  min RX leakage resistance 1000 ohm (5000.0 uA at 5 V), max TX series resistance n/a (never releases)
+V2 as drawn (R11=1k, R10=1k)   RXworst  min RX leakage resistance 1000 ohm (5000.0 uA at 5 V), max TX series resistance 152 ohm
+V2, R11=22k                    typ      min RX leakage resistance 10039 ohm (498.1 uA at 5 V), max TX series resistance 9932 ohm
+V2, R11=22k                    TXworst  min RX leakage resistance 2963 ohm (1687.2 uA at 5 V), max TX series resistance 2923 ohm
+V2, R11=22k                    RXworst  min RX leakage resistance 24716 ohm (202.3 uA at 5 V), max TX series resistance 24332 ohm
+Recommended                    typ      min RX leakage resistance 15681 ohm (318.9 uA at 5 V), max TX series resistance 15438 ohm
+Recommended                    TXworst  min RX leakage resistance 5453 ohm (916.9 uA at 5 V), max TX series resistance 5325 ohm
+Recommended                    RXworst  min RX leakage resistance 41457 ohm (120.6 uA at 5 V), max TX series resistance 40504 ohm
+
+====================================================================== 
+3. Supply and temperature corners (3 coils, RX state unless noted)
+======================================================================
+dropout 1.7 V, R10=1k: coil reaches 4.0 V (guaranteed operate at 23 C) at J4 supply = 5.99 V
+dropout 1.7 V, R10=10k: coil reaches 4.0 V (guaranteed operate at 23 C) at J4 supply = 5.99 V
+dropout 2.0 V, R10=1k: coil reaches 4.0 V (guaranteed operate at 23 C) at J4 supply = 6.29 V
+dropout 2.0 V, R10=10k: coil reaches 4.0 V (guaranteed operate at 23 C) at J4 supply = 6.29 V
+dropout 2.4 V, R10=1k: coil reaches 4.0 V (guaranteed operate at 23 C) at J4 supply = 6.69 V
+dropout 2.4 V, R10=10k: coil reaches 4.0 V (guaranteed operate at 23 C) at J4 supply = 6.69 V
+coil current per coil, rail setpoint 4.8 V, R(23C)=213: -20 C: 26.8 mA, 0 C: 24.5 mA, 27 C: 22.0 mA, 50 C: 20.2 mA, 70 C: 18.9 mA
+coil current per coil, rail setpoint 4.8 V, R(23C)=237: -20 C: 24.1 mA, 0 C: 22.0 mA, 27 C: 19.8 mA, 50 C: 18.2 mA, 70 C: 17.0 mA
+coil current per coil, rail setpoint 4.8 V, R(23C)=261: -20 C: 21.9 mA, 0 C: 20.0 mA, 27 C: 18.0 mA, 50 C: 16.5 mA, 70 C: 15.4 mA
+coil current per coil, rail setpoint 5.0 V, R(23C)=213: -20 C: 27.9 mA, 0 C: 25.5 mA, 27 C: 22.9 mA, 50 C: 21.1 mA, 70 C: 19.7 mA
+coil current per coil, rail setpoint 5.0 V, R(23C)=237: -20 C: 25.1 mA, 0 C: 23.0 mA, 27 C: 20.6 mA, 50 C: 18.9 mA, 70 C: 17.7 mA
+coil current per coil, rail setpoint 5.0 V, R(23C)=261: -20 C: 22.8 mA, 0 C: 20.9 mA, 27 C: 18.7 mA, 50 C: 17.2 mA, 70 C: 16.1 mA
+coil current per coil, rail setpoint 5.2 V, R(23C)=213: -20 C: 29.0 mA, 0 C: 26.5 mA, 27 C: 23.8 mA, 50 C: 21.9 mA, 70 C: 20.5 mA
+coil current per coil, rail setpoint 5.2 V, R(23C)=237: -20 C: 26.1 mA, 0 C: 23.9 mA, 27 C: 21.4 mA, 50 C: 19.7 mA, 70 C: 18.4 mA
+coil current per coil, rail setpoint 5.2 V, R(23C)=261: -20 C: 23.7 mA, 0 C: 21.7 mA, 27 C: 19.5 mA, 50 C: 17.9 mA, 70 C: 16.7 mA
+
+Full corner grid, recommended values: Vth(Q2) 1.0/1.7/2.5, T -20/27/70 C, Vth(Q1) -0.5/-0.9/-1.3, coil R -10/+10 %
+RX coil voltage min over the grid (rail 4.8 V): 4.728 V; TX coil voltage max: 0.000 V; Q1 Vgs in RX from -2.17 to -2.07 V
+Q1 in RX (recommended values, 13.8 V): Vgs -2.22 V, coil voltage 4.951 V, rail 4.963 V, coil current 61.7 mA, Rds(on) = 197 mohm
+
+====================================================================== 
+4. Timing (radio keyed at 8 ms, back to RX at 22 ms; sink 0.3 V)
+======================================================================
+V2 R11=22k, plain D4 : I_rx_mA=61.79, g2_below_1V_us=2.17, g1_above_4V_us=11.43, I_below_50pct_us=189.65, I_settle_below_10pct_us=524.86, RX_g1_below_4V_us=12.06, RX_I_above_80pct_us=413.53, RX_v5_min_V=1.55, Vds_Q1_min_V=-5.25
+Recommended : I_rx_mA=61.70, g2_below_1V_us=21.08, g1_above_4V_us=15.54, I_below_50pct_us=125.54, I_settle_below_10pct_us=217.01, RX_g1_below_4V_us=110.44, RX_I_above_80pct_us=512.26, RX_v5_min_V=3.46, Vds_Q1_min_V=-9.75
+
+Flyback options (D4 = SS34 always; extra element in series with it), settle = last time total coil current is above 10 % of its RX value (|I|, so ringing counts):
+plain D4       settle 529 us, 50% at 194 us, undershoot current -0.3 mA, Q1 Vds min -5.25 V (limit -30 V), /RLY min -0.25 V
++47 ohm        settle 359 us, 50% at 147 us, undershoot current -0.3 mA, Q1 Vds min -7.31 V (limit -30 V), /RLY min -2.31 V
++100 ohm       settle 258 us, 50% at 131 us, undershoot current -0.6 mA, Q1 Vds min -8.79 V (limit -30 V), /RLY min -3.79 V
++150 ohm       settle 217 us, 50% at 126 us, undershoot current -2.7 mA, Q1 Vds min -9.75 V (limit -30 V), /RLY min -4.75 V
++220 ohm       settle 359 us, 50% at 122 us, undershoot current -7.0 mA, Q1 Vds min -10.69 V (limit -30 V), /RLY min -5.69 V
++470 ohm       settle 666 us, 50% at 119 us, undershoot current -17.0 mA, Q1 Vds min -12.37 V (limit -30 V), /RLY min -7.37 V
++5.6 V zener   settle 936 us, 50% at 116 us, undershoot current -23.9 mA, Q1 Vds min -13.21 V (limit -30 V), /RLY min -8.21 V
++8.2 V zener   settle 958 us, 50% at 115 us, undershoot current -31.4 mA, Q1 Vds min -14.48 V (limit -30 V), /RLY min -9.48 V
++12 V zener    settle 964 us, 50% at 115 us, undershoot current -34.8 mA, Q1 Vds min -15.02 V (limit -30 V), /RLY min -10.02 V
++24 V zener    settle 964 us, 50% at 115 us, undershoot current -34.8 mA, Q1 Vds min -15.02 V (limit -30 V), /RLY min -10.02 V
+
+Sensitivity to the ASSUMED coil inductance (3 coils in parallel, settle time in us):
+L per coil 30m: {'plain D4': 281, '+100 ohm': 155, '+150 ohm': 143, '+220 ohm': 276, '+470 ohm': 458}
+L per coil 60m: {'plain D4': 529, '+100 ohm': 258, '+150 ohm': 217, '+220 ohm': 359, '+470 ohm': 666}
+L per coil 150m: {'plain D4': 1274, '+100 ohm': 610, '+150 ohm': 469, '+220 ohm': 365, '+470 ohm': 1047}
+L per coil 300m: {'plain D4': 2516, '+100 ohm': 1206, '+150 ohm': 939, '+220 ohm': 697, '+470 ohm': 845}
+
+Relay release estimate (KEY/ edge to contacts settled): electrical settle (above) + 1.3 ms typ / 3.0 ms max Omron release time (datasheet value, includes a short electrical part, so this is slightly pessimistic).
+V2 R11=22k, plain D4     electrical 0.52 ms -> total about 1.8 ms typ, 3.5 ms max
+Recommended              electrical 0.22 ms -> total about 1.5 ms typ, 3.2 ms max
+
+====================================================================== 
+5. Abuse (recommended values; radio disconnected unless noted)
+======================================================================
+DC on KEY/ through a source resistance (powered at 13.8 V). Limits: D3 about 1 W continuous (assumed, SMA), R4 0805 125 mW, Q2 gate +/-20 V.
++24 V via 1k   ohm: source 0.014 A, D3 0.014 A / 0.14 W, R4 0.20 mA / 0.04 mW, Q2 gate 9.47 V, +5V 4.96 V, coil V 4.95
++24 V via 100  ohm: source 0.141 A, D3 0.141 A / 1.39 W, R4 0.22 mA / 0.05 mW, Q2 gate 9.71 V, +5V 4.96 V, coil V 4.95
++24 V via 10   ohm: source 1.371 A, D3 1.371 A / 14.11 W, R4 0.23 mA / 0.05 mW, Q2 gate 10.06 V, +5V 4.96 V, coil V 4.95
++24 V via 0.1  ohm: source 65.616 A, D3 65.615 A / 1144.23 W, R4 0.54 mA / 0.29 mW, Q2 gate 16.90 V, +5V 4.96 V, coil V 4.95
++15 V via 1k   ohm: source 0.005 A, D3 0.005 A / 0.05 W, R4 0.20 mA / 0.04 mW, Q2 gate 9.37 V, +5V 4.96 V, coil V 4.95
++15 V via 100  ohm: source 0.052 A, D3 0.052 A / 0.51 W, R4 0.21 mA / 0.04 mW, Q2 gate 9.60 V, +5V 4.96 V, coil V 4.95
++15 V via 10   ohm: source 0.491 A, D3 0.490 A / 4.95 W, R4 0.22 mA / 0.05 mW, Q2 gate 9.87 V, +5V 4.96 V, coil V 4.95
++15 V via 0.1  ohm: source 22.262 A, D3 22.262 A / 284.36 W, R4 0.34 mA / 0.12 mW, Q2 gate 12.43 V, +5V 4.96 V, coil V 4.95
+-15 V via 1k   ohm: source -0.014 A, D3 0.014 A / 0.01 W, R4 -0.24 mA / 0.06 mW, Q2 gate -0.27 V, +5V 5.00 V, coil V 0.00
+-15 V via 100  ohm: source -0.144 A, D3 0.144 A / 0.09 W, R4 -0.24 mA / 0.06 mW, Q2 gate -0.35 V, +5V 5.00 V, coil V 0.00
+-15 V via 10   ohm: source -1.420 A, D3 1.419 A / 1.14 W, R4 -0.25 mA / 0.06 mW, Q2 gate -0.55 V, +5V 5.00 V, coil V 0.00
+-15 V via 0.1  ohm: source -69.392 A, D3 69.391 A / 559.35 W, R4 -0.57 mA / 0.32 mW, Q2 gate -7.49 V, +5V 5.00 V, coil V 0.00
+What if D3 is missing or has failed open (100 ohm source): +24 V -> Q2 gate 23.1 V, +15 V -> Q2 gate 14.5 V, -15 V -> Q2 gate -14.0 V
+
+Box UNPOWERED (J4 = 0 V), KEY/ pulled to +13.8 V through a resistor, as a radio pull-up would:
+pull-up 10k  R11=1k (V2 as drawn)   KEY/ 3.14 V, +5V rail 1.01 V, coil voltage 0.061 V (operate needs 4.0), coil current 0.76 mA, Q1 Vgs -0.92 V
+pull-up 10k  recommended            KEY/ 9.18 V, +5V rail 1.44 V, coil voltage 0.000 V (operate needs 4.0), coil current 0.00 mA, Q1 Vgs -0.49 V
+pull-up 1k   R11=1k (V2 as drawn)   KEY/ 9.30 V, +5V rail 1.04 V, coil voltage 0.307 V (operate needs 4.0), coil current 3.82 mA, Q1 Vgs -0.94 V
+pull-up 1k   recommended            KEY/ 9.54 V, +5V rail 1.49 V, coil voltage 0.000 V (operate needs 4.0), coil current 0.00 mA, Q1 Vgs -0.52 V
+pull-up 100  R11=1k (V2 as drawn)   KEY/ 9.77 V, +5V rail 1.04 V, coil voltage 0.326 V (operate needs 4.0), coil current 4.06 mA, Q1 Vgs -0.94 V
+pull-up 100  recommended            KEY/ 9.79 V, +5V rail 1.53 V, coil voltage 0.000 V (operate needs 4.0), coil current 0.00 mA, Q1 Vgs -0.54 V
+IEC 61000-4-2 8 kV contact (30 A, 1 ns)    +: KEY/ 4.96 to 13.59 V, Q2 gate 4.96 to 5.12 V, R4 peak 8.6 mA, +5V rail min 4.96 V, coil voltage min 4.95 V
+IEC 61000-4-2 8 kV contact (30 A, 1 ns)    -: KEY/ -3.87 to 4.96 V, Q2 gate 4.76 to 4.96 V, R4 peak 8.8 mA, +5V rail min 4.96 V, coil voltage min 4.95 V
+8/20 us surge, 24 A                        +: KEY/ 4.96 to 12.96 V, Q2 gate 4.96 to 11.08 V, R4 peak 5.1 mA, +5V rail min 4.96 V, coil voltage min 4.95 V
+8/20 us surge, 24 A                        -: KEY/ -3.26 to 4.96 V, Q2 gate -1.40 to 4.96 V, R4 peak 5.6 mA, +5V rail min 4.96 V, coil voltage min -4.75 V
+
+====================================================================== 
+6. Value sweeps around the recommended set, and soft start
+======================================================================
+R10=1k (V2 as drawn)               g2<1V 21 us, release settle 220 us, operate (g1<4V) 110 us, coil I 80% at 513 us, +5V dip to 2.71 V, Q1 Vgs RX -4.02 V
+R10=4.7k                           g2<1V 21 us, release settle 218 us, operate (g1<4V) 110 us, coil I 80% at 512 us, +5V dip to 2.79 V, Q1 Vgs RX -3.01 V
+R10=10k (rec)                      g2<1V 21 us, release settle 217 us, operate (g1<4V) 110 us, coil I 80% at 512 us, +5V dip to 3.46 V, Q1 Vgs RX -2.22 V
+R10=22k, R8=10k (Q1 Vgs too low)   g2<1V 21 us, release settle 214 us, operate (g1<4V) 111 us, coil I 80% at 515 us, +5V dip to 4.91 V, Q1 Vgs RX -1.40 V
+R10=10k + 10 nF across Q1 G-S      g2<1V 21 us, release settle 295 us, operate (g1<4V) 141 us, coil I 80% at 548 us, +5V dip to 4.85 V, Q1 Vgs RX -2.22 V
+R10=10k + 22 nF across Q1 G-S      g2<1V 21 us, release settle 389 us, operate (g1<4V) 176 us, coil I 80% at 588 us, +5V dip to 4.90 V, Q1 Vgs RX -2.22 V
+R10=4.7k + 47 nF                   g2<1V 21 us, release settle 731 us, operate (g1<4V) 175 us, coil I 80% at 586 us, +5V dip to 4.89 V, Q1 Vgs RX -3.01 V
+R10=1k + 100 nF                    g2<1V 21 us, release settle 1599 us, operate (g1<4V) 155 us, coil I 80% at 561 us, +5V dip to 4.23 V, Q1 Vgs RX -4.02 V
+R4=470, C3=10n                     g2<1V 9 us, release settle 212 us, operate (g1<4V) 116 us, coil I 80% at 517 us, +5V dip to 3.47 V, Q1 Vgs RX -2.22 V
+R4=1k, C3=1n                       g2<1V 2 us, release settle 208 us, operate (g1<4V) 19 us, coil I 80% at 420 us, +5V dip to 3.45 V, Q1 Vgs RX -2.22 V
+R4=1k, C3=100n                     g2<1V 210 us, release settle 304 us, operate (g1<4V) 1007 us, coil I 80% at 1418 us, +5V dip to 4.89 V, Q1 Vgs RX -2.22 V
+R8=4.7k                            g2<1V 21 us, release settle 213 us, operate (g1<4V) 113 us, coil I 80% at 514 us, +5V dip to 4.86 V, Q1 Vgs RX -1.42 V
+R8=22k                             g2<1V 21 us, release settle 228 us, operate (g1<4V) 109 us, coil I 80% at 511 us, +5V dip to 2.91 V, Q1 Vgs RX -3.07 V
+R11=10k                            g2<1V 25 us, release settle 217 us, operate (g1<4V) 46 us, coil I 80% at 448 us, +5V dip to 3.45 V, Q1 Vgs RX -2.22 V
+R11=47k                            g2<1V 20 us, release settle 217 us, operate (g1<4V) 243 us, coil I 80% at 646 us, +5V dip to 3.84 V, Q1 Vgs RX -2.22 V
+
+====================================================================== 
+7. U2 (L78L05ABUTR) dissipation, 3 coils on (RX)
+======================================================================
+supply 9.0 V -> U2 input 8.74 V, input current 74.9 mA, U2 dissipation 0.308 W, Tj = 42 C (Rth 55, Tamb 25), 87 C (Rth 55, Tamb 70), 56 C (Rth 100, Tamb 25), 101 C (Rth 100, Tamb 70), 71 C (Rth 150, Tamb 25), 116 C (Rth 150, Tamb 70)
+supply 9.0 V -> U2 input 8.74 V, input current 67.9 mA, U2 dissipation 0.281 W, Tj = 40 C (Rth 55, Tamb 25), 85 C (Rth 55, Tamb 70), 53 C (Rth 100, Tamb 25), 98 C (Rth 100, Tamb 70), 67 C (Rth 150, Tamb 25), 112 C (Rth 150, Tamb 70)
+supply 9.0 V -> U2 input 8.75 V, input current 53.4 mA, U2 dissipation 0.227 W, Tj = 37 C (Rth 55, Tamb 25), 82 C (Rth 55, Tamb 70), 48 C (Rth 100, Tamb 25), 93 C (Rth 100, Tamb 70), 59 C (Rth 150, Tamb 25), 104 C (Rth 150, Tamb 70)
+supply 12.0 V -> U2 input 11.74 V, input current 74.9 mA, U2 dissipation 0.532 W, Tj = 54 C (Rth 55, Tamb 25), 99 C (Rth 55, Tamb 70), 78 C (Rth 100, Tamb 25), 123 C (Rth 100, Tamb 70), 105 C (Rth 150, Tamb 25), 150 C (Rth 150, Tamb 70)
+supply 12.0 V -> U2 input 11.74 V, input current 67.9 mA, U2 dissipation 0.485 W, Tj = 52 C (Rth 55, Tamb 25), 97 C (Rth 55, Tamb 70), 74 C (Rth 100, Tamb 25), 119 C (Rth 100, Tamb 70), 98 C (Rth 150, Tamb 25), 143 C (Rth 150, Tamb 70)
+supply 12.0 V -> U2 input 11.75 V, input current 53.4 mA, U2 dissipation 0.387 W, Tj = 46 C (Rth 55, Tamb 25), 91 C (Rth 55, Tamb 70), 64 C (Rth 100, Tamb 25), 109 C (Rth 100, Tamb 70), 83 C (Rth 150, Tamb 25), 128 C (Rth 150, Tamb 70)
+supply 13.8 V -> U2 input 13.54 V, input current 74.9 mA, U2 dissipation 0.667 W, Tj = 62 C (Rth 55, Tamb 25), 107 C (Rth 55, Tamb 70), 92 C (Rth 100, Tamb 25), 137 C (Rth 100, Tamb 70), 125 C (Rth 150, Tamb 25), 170 C (Rth 150, Tamb 70)
+supply 13.8 V -> U2 input 13.54 V, input current 67.9 mA, U2 dissipation 0.607 W, Tj = 58 C (Rth 55, Tamb 25), 103 C (Rth 55, Tamb 70), 86 C (Rth 100, Tamb 25), 131 C (Rth 100, Tamb 70), 116 C (Rth 150, Tamb 25), 161 C (Rth 150, Tamb 70)
+supply 13.8 V -> U2 input 13.55 V, input current 53.4 mA, U2 dissipation 0.483 W, Tj = 52 C (Rth 55, Tamb 25), 97 C (Rth 55, Tamb 70), 73 C (Rth 100, Tamb 25), 118 C (Rth 100, Tamb 70), 97 C (Rth 150, Tamb 25), 142 C (Rth 150, Tamb 70)
+supply 15.0 V -> U2 input 14.74 V, input current 74.9 mA, U2 dissipation 0.757 W, Tj = 67 C (Rth 55, Tamb 25), 112 C (Rth 55, Tamb 70), 101 C (Rth 100, Tamb 25), 146 C (Rth 100, Tamb 70), 139 C (Rth 150, Tamb 25), 184 C (Rth 150, Tamb 70)
+supply 15.0 V -> U2 input 14.74 V, input current 67.9 mA, U2 dissipation 0.689 W, Tj = 63 C (Rth 55, Tamb 25), 108 C (Rth 55, Tamb 70), 94 C (Rth 100, Tamb 25), 139 C (Rth 100, Tamb 70), 128 C (Rth 150, Tamb 25), 173 C (Rth 150, Tamb 70)
+supply 15.0 V -> U2 input 14.75 V, input current 53.4 mA, U2 dissipation 0.547 W, Tj = 55 C (Rth 55, Tamb 25), 100 C (Rth 55, Tamb 70), 80 C (Rth 100, Tamb 25), 125 C (Rth 100, Tamb 70), 107 C (Rth 150, Tamb 25), 152 C (Rth 150, Tamb 70)
+supply 16.0 V -> U2 input 15.74 V, input current 74.9 mA, U2 dissipation 0.832 W, Tj = 71 C (Rth 55, Tamb 25), 116 C (Rth 55, Tamb 70), 108 C (Rth 100, Tamb 25), 153 C (Rth 100, Tamb 70), 150 C (Rth 150, Tamb 25), 195 C (Rth 150, Tamb 70)
+supply 16.0 V -> U2 input 15.74 V, input current 67.9 mA, U2 dissipation 0.757 W, Tj = 67 C (Rth 55, Tamb 25), 112 C (Rth 55, Tamb 70), 101 C (Rth 100, Tamb 25), 146 C (Rth 100, Tamb 70), 138 C (Rth 150, Tamb 25), 183 C (Rth 150, Tamb 70)
+supply 16.0 V -> U2 input 15.75 V, input current 53.4 mA, U2 dissipation 0.601 W, Tj = 58 C (Rth 55, Tamb 25), 103 C (Rth 55, Tamb 70), 85 C (Rth 100, Tamb 25), 130 C (Rth 100, Tamb 70), 115 C (Rth 150, Tamb 25), 160 C (Rth 150, Tamb 70)
+
+done

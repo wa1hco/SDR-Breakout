@@ -1,0 +1,22 @@
+Version 4
+SymbolType CELL
+LINE Normal 16 0 16 24
+LINE Normal 16 72 16 96
+LINE Normal 0 24 32 24
+LINE Normal 32 24 32 72
+LINE Normal 32 72 0 72
+LINE Normal 0 72 0 24
+LINE Normal 8 40 24 40
+LINE Normal 8 48 24 48
+LINE Normal 8 56 24 56
+WINDOW 0 40 24 Left 2
+WINDOW 3 40 56 Left 2
+SYMATTR Prefix X
+SYMATTR Value G6K_5V
+SYMATTR Description Omron G6K-2F-Y 5 V coil, R + L
+PIN 16 0 NONE 0
+PINATTR PinName A
+PINATTR SpiceOrder 1
+PIN 16 96 NONE 0
+PINATTR PinName B
+PINATTR SpiceOrder 2

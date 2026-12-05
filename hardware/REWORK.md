@@ -1,13 +1,13 @@
-# V3.5 rework: KEY/ input polarity inverted
+# V1 rework: KEY/ input polarity inverted
 
 | | |
 |---|---|
-| Board version | **V3.5** (git tag `V3.5`, commit `da02870`, the version sent to JLCPCB for assembly) |
-| Branch | `V3.5-rework` (as-reworked board; the real fix goes into V3.6 on `main`) |
+| Board version | **V1** (git tag `V1`, commit `da02870`, the version sent to JLCPCB for assembly) |
+| Branch | `V1-rework` (as-reworked V1 boards). The proper layout fix goes on branch `V2`. `main` stays at the as-fabbed V1 (`da02870`) until that work is merged. |
 | Issue | none opened yet (add link here) |
 | Status | **Plan only. Nothing here has been done on a board yet.** Items marked **verify on bench** are unconfirmed. |
 
-Reference designators and coordinates below come from the V3.5 `.kicad_sch` /
+Reference designators and coordinates below come from the V1 `.kicad_sch` /
 `.kicad_pcb` (board coordinates in mm, KiCad page coordinates, y increases
 downward). Net names are KiCad's auto-names; there is no net called `KEY/` in
 the schematic.
@@ -24,7 +24,7 @@ With the radio's PTT/key line connected to the KEY/ jack:
 
 So the box is in the receive state exactly when the radio transmits. TX power
 goes into the SDR input path (only the BAV99 limiter protects it). **Do not
-transmit through a V3.5 board until it is reworked.**
+transmit through a V1 board until it is reworked.**
 
 ## 2. Root cause
 
@@ -32,7 +32,7 @@ In the earlier design a logic input and a 2N7002 inverter sat between the key
 input and the relay-coil high-side switch. When they were removed, KEY/ ended up
 driving the P-channel switch gate directly, and the sense inverted.
 
-Circuit as built in V3.5 (all reference designators from the schematic):
+Circuit as built in V1 (all reference designators from the schematic):
 
 ```
  KEY/ jack J3 (tip pads 2 and 3 tied, sleeve pad 1 = GND)
@@ -179,7 +179,7 @@ the diode-test mode before soldering.
   well below the 2N7002's minimum threshold of 1 V, even with 0.2 V to 0.5 V
   of radio PTT saturation voltage added. 10 k would give 0.45 V and also works.
 * **Key line load:** with KEY/ grounded the radio's key line sinks
-  5 V/23 k ≈ 0.22 mA through R10 + R4 (the V3.5 circuit drew 0.45 mA).
+  5 V/23 k ≈ 0.22 mA through R10 + R4 (the V1 circuit drew 0.45 mA).
   That is within any radio's key output. **Verify on bench:** the radio's
   open-circuit voltage on its key line. If it has its own pull-up above 5 V
   the node will sit at that voltage, up to the D3 clamp (8 V). That is fine for
@@ -195,7 +195,7 @@ the diode-test mode before soldering.
   relays stay released).
 * **Switching speed:** the RC on the Q2 gate (1k × 1n) is 1 µs. The Q1 gate rises
   through R8 10 k (≈ 3 µs to 10 µs). Relay operate/release times are ms, so
-  timing is dominated by the relays (unchanged from V3.5).
+  timing is dominated by the relays (unchanged from V1).
 
 ### 4.6 Coil standby current (relays energized in RX)
 
@@ -209,13 +209,13 @@ markings say DC5).
 * Plus 0.5 mA in R8 and 0.2 mA in R10.
 * U2 (ST L78L05ABUTR, SOT-89, 100 mA max) supplies this. 63 to 70 mA is inside
   the 100 mA rating but it is the heavy part of U2's load, and it is now a
-  **continuous** load, because the RX state is the long-duration state. In V3.5
+  **continuous** load, because the RX state is the long-duration state. In V1
   as built it was the TX state that drew it.
 * Dissipation in U2: (Vin − 5 V) × 66 mA. At 12 V in that is 0.46 W; at 13.8 V
   (about 13.4 V after D1) it is about 0.55 W. That is high for SOT-89. **Verify
   on bench:** U2 case temperature after 30 min in RX at the highest supply you
   will use. If it is too hot, a 12 V coil variant (G6K-2F-Y DC12, 9.1 mA each)
-  would cut it, but that is a V3.6 change, not a rework.
+  would cut it, but that is a V2 change, not a rework.
 * Total from 12 V is about 63 mA of relay current plus whatever the ERA-51
   branch draws (U1 9 V through R9 68 Ω, a few tens of mA when U4 is fitted).
 
@@ -283,7 +283,7 @@ Measure at the pads listed in 4.2.
 * Lift R4 and wire KEY/ straight to the Q2 gate: same result, but loses the
   R4/C3 filter.
 
-## 7. Fix for V3.6
+## 7. Fix for V2
 
 Schematic change on `main` (no relay-net changes):
 
@@ -297,12 +297,12 @@ Routing: remove the straight R8/C3/R4 trace connection (Q1.G + R8.1 are one net,
 Q2.D joins them; C3.1 + R4.1 + R10.1 + Q2.G are the other net).
 Add a DRC/silk note: "KEY/ open = RX".
 
-Optional for V3.6, separate from the fix: the 5 V relay coils load U2 with about
+Optional for V2, separate from the fix: the 5 V relay coils load U2 with about
 63 mA continuously in RX (0.46 W to 0.55 W in U2). A 12 V coil variant
 (G6K-2F-Y DC12, 9.1 mA each) fed from the 12 V rail would remove that, but Q1 would
-then need its gate drive checked at 12 V. Decide with the rest of the V3.6 review.
+then need its gate drive checked at 12 V. Decide with the rest of the V2 review.
 
-Related V3.6 items already open elsewhere (D3 package and description, U2
+Related V2 items already open elsewhere (D3 package and description, U2
 dissipation, U4 DNP, L1 NRND, R5/R7 LCSC C1015 vs C17408) are tracked in the
 parts audit, not here.
 
@@ -314,4 +314,5 @@ See `rework-photos/` (placeholder, add photos of the finished rework).
 
 | Date | Note |
 |---|---|
-| 2026-12-05 | Initial rework plan, derived from V3.5 schematic/PCB and Jeff's description. Not yet tested. |
+| 2026-12-05 | Initial rework plan, derived from the fabbed board schematic/PCB and Jeff's description. Not yet tested. |
+| 2026-12-05 | Revisions renamed: the fabbed board is V1 (was tagged V3.5), the next layout is V2 (was V3.6), this branch is `V1-rework`. |

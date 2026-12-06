@@ -207,3 +207,22 @@ is better (365 and 697 us against 469 and 939 us). Both are much better than pla
 | `results.txt` | all numbers |
 | `key_thresholds.png driver_margins.png release_timing.png abuse.png` | plots |
 | `schematic-preview.png` | quick picture of the `.asc` layout, drawn by my generator, not by LTspice |
+
+## KiCad sim, SN74LVC1G14 Schmitt version (`kicad-schmitt/`)
+
+Simulates the V2 board schematic as drawn: J3 KEY/ -> D3 -> R4 1k -> INP (R11 22k pull-up, C3 10n, D6 BAT54SW clamp) ->
+U5 SN74LVC1G14 -> R10 4.7k -> Q1 gate (R8 100k pull-up) -> RLY -> K1-K3 coils, with R12 150 + D4 flyback and U2 L78L05 from the 12 V rail.
+Reference designators and values match `hardware/SDR-Breakout.kicad_sch`. Sim-only parts: V1/S1/V2/R21/C20 (radio key), R27 (leakage), R20, V12, V3 (0 V current sense), R24-R26/L1-L3 (coils).
+
+To run: open `kicad-schmitt/key-driver-schmitt.kicad_pro`, open the schematic, then Inspect > Simulator and Run.
+The project is set to compatibility mode LTspice (`model_mode` 3). The Transient tab is the `.tran 1u 40m 0 2u` text on the sheet.
+`t_rel`, `t_op`, `v5min`, `vflymin` and `vgmax` print in the console.
+
+Change values by editing the `.param` text on the sheet: `P_R4 P_R8 P_R10 P_R11 P_C3 RF` (R12), `VTP`/`VTN` (inverter switching points, typ 2.6/1.9 V,
+worst case 3.33 and 1.41 V), `RLK` (leakage on an open KEY/), `VSAT`/`RSAT` (radio key output), `VSUP`, `TJ`.
+The inverter, BAT54S and the L78L05 model are behavioral subcircuits in `key-driver.lib`. They are not vendor models and the
+inverter thresholds are fixed, not scaled with VCC.
+
+`schmitt-waveforms.png` shows KEY/, INP, Y, G1, RLY and I(V3). `key-driver-schmitt.png` is the schematic.
+Finding: C7 100n on +5V lets the rail dip to about 2 V (1.6 V with a 140 mA regulator limit) at relay turn-on, which pulls INP down through D6.
+4.7 uF or more on +5V removes it. `key-driver.lib` was also fixed: a node named `vt` in the L78L05 model broke PSpice and LTspice-PSpice modes.

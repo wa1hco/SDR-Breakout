@@ -51,10 +51,10 @@
 * BIL makes the input current equal the output current (a series regulator).
 * Thermal shutdown and Tj are NOT modeled; the dissipation is computed in post processing.
 .subckt L78L05 in out gnd params: VSET=5 VDO=1.7 IQ=5m RO=0.6 ILIM=0.25 RSNK=5k
-BVT vt gnd V=min({VSET},max(V(in,gnd)-{VDO},0))
-BOUT gnd out I=min(max((V(vt,gnd)-V(out,gnd))/{RO},(V(vt,gnd)-V(out,gnd))/{RSNK}),{ILIM})
+BVT vreg gnd V=min({VSET},max(V(in,gnd)-{VDO},0))
+BOUT gnd out I=min(max((V(vreg,gnd)-V(out,gnd))/{RO},(V(vreg,gnd)-V(out,gnd))/{RSNK}),{ILIM})
 BIQ in gnd I={IQ}*max(min(V(in,gnd)/3,1),0)
-BIL in gnd I=min(max((V(vt,gnd)-V(out,gnd))/{RO},(V(vt,gnd)-V(out,gnd))/{RSNK}),{ILIM})
+BIL in gnd I=min(max((V(vreg,gnd)-V(out,gnd))/{RO},(V(vreg,gnd)-V(out,gnd))/{RSNK}),{ILIM})
 .ends L78L05
 
 * ---------------------------------------------------------------- K1..K3 Omron G6K-2F-Y 5 VDC coil
@@ -82,3 +82,40 @@ RSATR sa sm {RSAT}
 SSK out sm ctl gnd SWK
 RLEAK out gnd {RLK}
 .ends RADIO_KEY
+
+* ---------------------------------------------------------------- D6 BAT54SW (dual Schottky, series pair, SOT-323)
+* Pin 1 = anode of the lower diode (to GND), pin 2 = cathode of the upper diode (to +5V), pin 3 = common
+* (to the inverter input).  Vf about 0.32 V at 1 mA, 0.4 V at 10 mA, about 0.8 V at 100 mA, Cj about 10 pF,
+* reverse leakage 2 uA max at 25 V (model about 10 nA).
+.model DBAT54 D(Is=1e-8 N=1.04 Rs=4 Cjo=10p M=0.4 Vj=0.4 BV=30 IBV=2u)
+.subckt BAT54S a1 k2 com
+DLO a1 com DBAT54
+DHI com k2 DBAT54
+.ends BAT54S
+
+* ---------------------------------------------------------------- U5 SN74LVC1G14 single Schmitt-trigger inverter (TI), behavioral
+* Pins: a = input (pin 2), y = output (pin 4), vcc (pin 5), gnd (pin 3).
+* Datasheet, Vcc = 4.5 V to 5.5 V: VT+ 1.7 to 3.3 V (max 3.33 V at 4.5 V, 3.85 V at 5.5 V), VT- 1.41 V min at
+* 4.5 V.  The typical switching points used as defaults are VTP = 2.6 V and VTN = 1.9 V, held fixed here (the
+* real thresholds move about proportionally with Vcc).  Sweep VTP and VTN for the worst case.
+*   y goes low when a rises above VTP and high again when a falls below VTN (hysteresis between).
+*   RO   = output resistance (about 25 ohm at 5 V, 24 mA drive), TPD = propagation delay (about 4 ns at 5 V)
+*   The input has a diode to GND (IIK, clamps at -0.6 V).  A diode from the input to Vcc is NOT part of an
+*   LVC input (it is 5.5 V tolerant, absolute max 6.5 V); set CLAMPH=1 to add one for what-if runs.
+* The hysteresis comes from the SW model: Vh=1 on a control scaled to +-1 per half hysteresis.
+.model SWSCH SW(Vt=0 Vh=1 Ron=1m Roff=1G)
+.model DLVC D(Is=1e-12 N=1.2 Rs=5 Cjo=0.5p)
+.subckt SN74LVC1G14 a y vcc gnd params: VTP=2.6 VTN=1.9 RO=25 TPD=4n CLAMPH=0
+CIN a gnd 3.5p
+DCLL gnd a DLVC
+DCLH a vcc DLVC {1e-9+CLAMPH}
+BCTL ctl gnd V=(V(a,gnd)-0.5*({VTP}+{VTN}))/max(0.5*({VTP}-{VTN}),1m)
+RDLY ctl cdl 100
+CDLY cdl gnd {TPD/200}
+BNEG cng gnd V=-V(cdl,gnd)
+SLO y ylo cdl gnd SWSCH
+RLO ylo gnd {RO}
+SHI vcc yhi cng gnd SWSCH
+RHI yhi y {RO}
+BICC vcc gnd I=1u
+.ends SN74LVC1G14

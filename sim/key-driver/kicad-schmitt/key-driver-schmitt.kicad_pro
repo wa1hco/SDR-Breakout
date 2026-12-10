@@ -424,7 +424,7 @@
       "meta": {
         "version": 0
       },
-      "model_mode": 3,
+      "model_mode": 4,
       "workbook_filename": "key-driver-schmitt.wbk"
     },
     "page_layout_descr_file": "",
@@ -434,17 +434,17 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "key-driver-sim.kicad_sch",
-        "name": "key-driver-sim",
+        "filename": "key-driver-schmitt.kicad_sch",
+        "name": "key-driver-schmitt",
         "uuid": "3c9550b9-7b0c-4502-b36e-9d422cad13da"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#GND21-22,C8,U3",
     "variants": []
   },
   "sheets": [
     [
-      "50a64253-845c-4acc-ae76-e13a73c9e14f",
+      "3c9550b9-7b0c-4502-b36e-9d422cad13da",
       "key-driver-schmitt"
     ]
   ],

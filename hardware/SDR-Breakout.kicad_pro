@@ -592,10 +592,22 @@
     },
     "net_colors": {},
     "netclass_assignments": {
+      "/9V": [
+        "RF"
+      ],
       "/RF_rx_xcvr": [
         "RF"
       ],
       "GND": [
+        "RF"
+      ],
+      "Net-(C10-Pad2)": [
+        "RF"
+      ],
+      "Net-(C12-Pad2)": [
+        "RF"
+      ],
+      "Net-(D5-A)": [
         "RF"
       ],
       "Net-(J2-In)": [
@@ -605,6 +617,15 @@
         "RF"
       ],
       "Net-(U3-PORT2)": [
+        "RF"
+      ],
+      "Net-(U3-SUM)": [
+        "RF"
+      ],
+      "Net-(U4-RF-IN)": [
+        "RF"
+      ],
+      "Net-(U4-RF-OUT{slash}DC)": [
         "RF"
       ]
     },
@@ -823,7 +844,7 @@
         "uuid": "d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR1-71,C1-21,D1-8,H1,J1-6,J11-16,K1-6,K9-11,L1-4,Q1-2,R1-14,TP1-2,U1-6",
+    "used_designators": "#FLG1-3,#PWR1-71,C1-21,D1-8,H1,J1-6,J11-16,K1-6,K9-11,L1-4,Q1-2,R1-14,R23-24,TP1-2,U1-6",
     "variants": []
   },
   "sheets": [

@@ -32,3 +32,7 @@
 (rule "JLCPCB silk to silk"
 	(constraint silk_clearance (min 0.15mm))
 	(condition "A.Layer == B.Layer"))
+
+(rule "TX pour pullback"
+	(constraint clearance (min 1.6mm))
+	(condition "(A.Type == 'Zone' && (B.NetName == '/RF_thru' || B.NetName == '/RF_xcvr' || B.NetName == '/RF_ant')) || (B.Type == 'Zone' && (A.NetName == '/RF_thru' || A.NetName == '/RF_xcvr' || A.NetName == '/RF_ant'))"))

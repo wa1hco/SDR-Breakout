@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -555,24 +555,21 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
         "schematic_color": "rgb(0, 0, 255)",
-        "track_width": 0.3424,
+        "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3
       },
       {
-        "bus_width": 10,
         "clearance": 0.8,
-        "line_style": 0,
-        "name": "RF_power",
+        "name": "RF_Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
-        "schematic_color": "rgb(194, 0, 0)",
-        "track_width": 1.0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 2.6,
         "tuning_profile": "",
-        "via_diameter": 1.5,
-        "via_drill": 0.6,
-        "wire_width": 10
+        "via_diameter": 0.6,
+        "via_drill": 0.4
       },
       {
         "clearance": 0.4,
@@ -591,44 +588,7 @@
       "version": 5
     },
     "net_colors": {},
-    "netclass_assignments": {
-      "/9V": [
-        "RF"
-      ],
-      "/RF_rx_xcvr": [
-        "RF"
-      ],
-      "GND": [
-        "RF"
-      ],
-      "Net-(C10-Pad2)": [
-        "RF"
-      ],
-      "Net-(C12-Pad2)": [
-        "RF"
-      ],
-      "Net-(D5-A)": [
-        "RF"
-      ],
-      "Net-(J2-In)": [
-        "RF"
-      ],
-      "Net-(U3-PORT1)": [
-        "RF"
-      ],
-      "Net-(U3-PORT2)": [
-        "RF"
-      ],
-      "Net-(U3-SUM)": [
-        "RF"
-      ],
-      "Net-(U4-RF-IN)": [
-        "RF"
-      ],
-      "Net-(U4-RF-OUT{slash}DC)": [
-        "RF"
-      ]
-    },
+    "netclass_assignments": {},
     "netclass_patterns": [
       {
         "netclass": "Signal",
@@ -659,15 +619,27 @@
         "pattern": "/RF_rx_ant"
       },
       {
-        "netclass": "RF_power",
+        "netclass": "Default",
         "pattern": "/RF_thru"
       },
       {
-        "netclass": "RF_power",
+        "netclass": "Default",
         "pattern": "/RF_xcvr"
       },
       {
-        "netclass": "RF_power",
+        "netclass": "Default",
+        "pattern": "/RF_ant"
+      },
+      {
+        "netclass": "RF_Power",
+        "pattern": "/RF_thru"
+      },
+      {
+        "netclass": "RF_Power",
+        "pattern": "/RF_xcvr"
+      },
+      {
+        "netclass": "RF_Power",
         "pattern": "/RF_ant"
       }
     ]
@@ -778,6 +750,18 @@
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KiLib_Generator",
+          "name": "KiLib_Generator",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -844,7 +828,7 @@
         "uuid": "d2a8dc25-3838-46c3-afb5-ecb8e9e38910"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR1-71,C1-21,D1-8,H1,J1-6,J11-16,K1-6,K9-11,L1-4,Q1-2,R1-14,R23-24,TP1-2,U1-6",
+    "used_designators": "#FLG1-3,#PWR1-71,C1-23,D1-12,H1,J1-6,J11-16,K1-6,K9-11,L1-4,Q1-2,R1-15,R23-25,TP1-2,U1-8",
     "variants": []
   },
   "sheets": [

@@ -1,11 +1,11 @@
 {
   "custom_cursors": 2,
-  "last_sch_text_sim_command": ".tran 1u 40m 0 2u\n.meas tran t_rel TRIG v(ctl) val=0.5 rise=1 TARG i(V3) val=6.3m fall=1\n.meas tran t_op TRIG v(ctl) val=0.5 fall=1 TARG v(rly) val=4.0 rise=1",
+  "last_sch_text_sim_command": ".tran .02u 25m 0 .02u\n.meas tran t_rel TRIG v(ctl) val=0.5 rise=1 TARG i(V3) val=6.3m fall=1\n.meas tran t_op TRIG v(ctl) val=0.5 fall=1 TARG v(rly) val=4.0 rise=1",
   "tabs": [
     {
       "analysis": "TRAN",
       "commands": [
-        ".tran 1u 40m 0 2u",
+        ".tran 30n 25m 0 50n",
         ".kicad adjustpaths",
         ".save all",
         ".probe alli",
@@ -21,6 +21,26 @@
       "measurements": [],
       "showGrid": true,
       "traces": [
+        {
+          "color": "rgb(255, 127, 0)",
+          "signal": "I(MQ1:d)",
+          "trace_type": 258
+        },
+        {
+          "color": "rgb(152, 78, 163)",
+          "signal": "V(+5V)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(255, 255, 51)",
+          "signal": "V(G1)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(55, 126, 184)",
+          "signal": "V(KEY)",
+          "trace_type": 257
+        },
         {
           "color": "rgb(228, 26, 28)",
           "signal": "V(RLY)",

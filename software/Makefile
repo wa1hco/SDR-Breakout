@@ -61,11 +61,15 @@ checkport:
 ping: checkport
 	$(PYMCUPROG) ping $(UPDI)
 
-fuses: $(BUILD)/$(TARGET)-fuses.hex checkport
-	$(PYMCUPROG) write $(UPDI) -m fuses --verify -f $(BUILD)/$(TARGET)-fuses.hex
+# Write non-reserved fuse bytes directly (pymcuprog rejects -m with -f).
+# Values match FUSES in main.c: WDTCFG=0x00, BODCFG=0x00, OSCCFG=0x02,
+# SYSCFG0=0xC4 (PA0=UPDI), SYSCFG1=0x00 (0 ms SUT).
+fuses: checkport
+	$(PYMCUPROG) write $(UPDI) -m fuses -o 0 -l 0x00 0x00 0x02
+	$(PYMCUPROG) write $(UPDI) -m fuses -o 5 -l 0xC4 0x00
 
 flash: $(BUILD)/$(TARGET).hex checkport
-	$(PYMCUPROG) write $(UPDI) -m flash --erase --verify -f $(BUILD)/$(TARGET).hex
+	$(PYMCUPROG) write $(UPDI) --erase --verify -f $(BUILD)/$(TARGET).hex
 
 program: fuses flash
 

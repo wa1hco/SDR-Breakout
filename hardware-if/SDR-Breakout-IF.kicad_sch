@@ -3707,6 +3707,139 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "wa1hco:Hammond_1590LB_50x50_Lid"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Hammond_1590LB_50x50_Lid"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "wa1hco:Hammond_1590LB_50x50_Lid_PCB"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.hammfg.com/files/parts/pdf/1590LB.pdf"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Hammond 1590LB lid-PCB enclosure outline with plated 6-32 holes and a soldermask-open ground contact ring. Wire pin 1 to GND. All footprint pads are number 1 and use a solid zone connection."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Hammond 1590LB enclosure lid PCB ground ring mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Hammond_1590LB_50x50_Lid*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Hammond_1590LB_50x50_Lid_0_1"
+				(rectangle
+					(start -5.08 6.35)
+					(end 5.08 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -3.81 5.08)
+					(end 3.81 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Hammond_1590LB_50x50_Lid_1_1"
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "12V and Key"
 		(exclude_from_sim no)
@@ -3894,12 +4027,6 @@
 		(uuid "f75d5b52-d7ed-4910-a0e9-d32e07b6649d")
 	)
 	(junction
-		(at 118.11 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "174d6cac-1194-42ed-be4c-95e636e1637d")
-	)
-	(junction
 		(at 207.01 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3930,7 +4057,7 @@
 		(uuid "3b340dc1-c205-4006-afb8-cf1aa380ad2c")
 	)
 	(junction
-		(at 118.11 58.42)
+		(at 111.76 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "49c58094-a7d2-4a8a-af74-d636001486ce")
@@ -3942,7 +4069,7 @@
 		(uuid "50daa201-1a23-4c99-8c46-b391ad165e58")
 	)
 	(junction
-		(at 99.06 68.58)
+		(at 95.25 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b26f915-3871-4304-960f-10234855e82a")
@@ -4026,7 +4153,7 @@
 		(uuid "c070f90c-cf22-478e-9a31-67cfc68cdd8e")
 	)
 	(junction
-		(at 115.57 68.58)
+		(at 111.76 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c88a4ac7-bfac-4c9d-8763-9fb76dfe623a")
@@ -4036,6 +4163,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f2c1f19b-cf83-4ab8-a1b6-1fbe33d027c2")
+	)
+	(wire
+		(pts
+			(xy 120.65 58.42) (xy 120.65 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00f178c5-3dcf-4a2e-b9c7-9586f9a106b1")
 	)
 	(wire
 		(pts
@@ -4049,7 +4186,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 68.58) (xy 118.11 68.58)
+			(xy 95.25 68.58) (xy 123.19 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4089,23 +4226,13 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 135.89) (xy 76.2 135.89)
+			(xy 50.8 135.89) (xy 76.2 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "104785e1-11e5-42ec-8ea5-3c5963318635")
-	)
-	(wire
-		(pts
-			(xy 118.11 58.42) (xy 123.19 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1253b82e-b73e-4461-bad5-9edb74aa0841")
 	)
 	(wire
 		(pts
@@ -4159,7 +4286,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 68.58) (xy 99.06 73.66)
+			(xy 95.25 68.58) (xy 95.25 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4189,7 +4316,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 73.66) (xy 114.3 73.66)
+			(xy 111.76 73.66) (xy 110.49 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4309,27 +4436,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 60.96) (xy 125.73 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45c92b56-4d8d-41aa-a8c5-4db9df374b4e")
-	)
-	(wire
-		(pts
-			(xy 123.19 66.04) (xy 125.73 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "478e84a2-b48c-4ef0-8d16-8382a71f9a77")
-	)
-	(wire
-		(pts
-			(xy 31.75 135.89) (xy 45.72 135.89)
+			(xy 31.75 135.89) (xy 43.18 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4359,7 +4466,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 66.04) (xy 118.11 68.58)
+			(xy 111.76 66.04) (xy 111.76 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4399,7 +4506,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 68.58) (xy 115.57 73.66)
+			(xy 111.76 68.58) (xy 111.76 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4426,16 +4533,6 @@
 			(type default)
 		)
 		(uuid "60f237ff-1297-4b8c-bf06-56b3e994edcf")
-	)
-	(wire
-		(pts
-			(xy 123.19 68.58) (xy 123.19 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "662d5924-849e-4231-9eaf-718862150228")
 	)
 	(wire
 		(pts
@@ -4639,6 +4736,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 66.04) (xy 125.73 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a42e055d-3973-4ee7-9305-bc54ad39e47c")
+	)
+	(wire
+		(pts
 			(xy 33.02 137.16) (xy 33.02 140.97)
 		)
 		(stroke
@@ -4646,6 +4753,16 @@
 			(type default)
 		)
 		(uuid "a7720b0a-d2da-4b14-9554-bfa49e57beb9")
+	)
+	(wire
+		(pts
+			(xy 123.19 60.96) (xy 125.73 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9229a3c-f9b4-4f12-b4de-d0e0751d3fdc")
 	)
 	(wire
 		(pts
@@ -4779,7 +4896,17 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 58.42) (xy 118.11 60.96)
+			(xy 123.19 60.96) (xy 123.19 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb097ab4-70f3-40e6-91a5-1de134e8d5c5")
+	)
+	(wire
+		(pts
+			(xy 111.76 58.42) (xy 111.76 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4816,16 +4943,6 @@
 			(type default)
 		)
 		(uuid "c0a62d97-67c9-45e6-bd8f-206f2e580a7f")
-	)
-	(wire
-		(pts
-			(xy 118.11 68.58) (xy 123.19 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c768ad5b-1fe6-4282-adc3-6b09ce6723f3")
 	)
 	(wire
 		(pts
@@ -4919,16 +5036,6 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 58.42) (xy 123.19 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ecb29f14-8013-4fc3-b4b2-f2614769f1a2")
-	)
-	(wire
-		(pts
 			(xy 30.48 134.62) (xy 31.75 134.62)
 		)
 		(stroke
@@ -4939,7 +5046,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 58.42) (xy 118.11 58.42)
+			(xy 95.25 58.42) (xy 120.65 58.42)
 		)
 		(stroke
 			(width 0)
@@ -5166,6 +5273,85 @@
 			(justify left bottom)
 		)
 		(uuid "fff0bc7e-7c93-4c34-b308-f5f991bd73b4")
+	)
+	(symbol
+		(lib_id "wa1hco:Hammond_1590LB_50x50_Lid")
+		(at 240.03 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0c4e0adb-101d-4c1d-a879-4222dc9fe01c")
+		(property "Reference" "H1"
+			(at 246.38 153.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Hammond_1590LB_50x50_Lid"
+			(at 246.38 156.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "wa1hco:Hammond_1590LB_50x50_Lid_PCB"
+			(at 240.03 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.hammfg.com/files/parts/pdf/1590LB.pdf"
+			(at 240.03 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hammond 1590LB lid-PCB enclosure outline with plated 6-32 holes and a soldermask-open ground contact ring. Wire pin 1 to GND. All footprint pads are number 1 and use a solid zone connection."
+			(at 240.03 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e8461b7f-d558-4171-9e13-0b816311e088")
+		)
+		(instances
+			(project "SDR-Breakout-IF"
+				(path "/7c3e1a90-4b2f-4d6a-9e15-2f8a6c0d4b71"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6297,7 +6483,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "wa1hco:Transformer_BN-61-2402_Hybrid_0deg"
 			(at 138.43 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -6592,6 +6778,84 @@
 			(project "SDR-Breakout-IF"
 				(path "/7c3e1a90-4b2f-4d6a-9e15-2f8a6c0d4b71"
 					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 240.03 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "5e515d8e-1a61-4d5d-bf13-39b0a67b9943")
+		(property "Reference" "#PWR025"
+			(at 240.03 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 240.03 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 240.03 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 240.03 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9e99b816-138c-46e9-b035-7110ab0d2a5a")
+		)
+		(instances
+			(project "SDR-Breakout-IF"
+				(path "/7c3e1a90-4b2f-4d6a-9e15-2f8a6c0d4b71"
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -7276,7 +7540,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 106.68 78.74 0)
+		(at 102.87 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7286,7 +7550,7 @@
 		(dnp no)
 		(uuid "88f04091-a777-411d-b8a2-44476cb5b7af")
 		(property "Reference" "#PWR03"
-			(at 111.76 78.74 0)
+			(at 107.95 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7297,7 +7561,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 109.22 78.74 0)
+			(at 105.41 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7308,7 +7572,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 78.74 0)
+			(at 102.87 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7319,7 +7583,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 78.74 0)
+			(at 102.87 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7330,7 +7594,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 106.68 78.74 0)
+			(at 102.87 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7756,7 +8020,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 118.11 63.5 0)
+		(at 111.76 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7766,7 +8030,7 @@
 		(dnp no)
 		(uuid "a2b8a88d-2b10-49b8-822d-dc6713e5ba45")
 		(property "Reference" "R1"
-			(at 120.65 62.23 0)
+			(at 114.3 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7776,7 +8040,7 @@
 			)
 		)
 		(property "Value" "100"
-			(at 120.65 64.77 0)
+			(at 114.3 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7786,7 +8050,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 118.11 63.5 0)
+			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7797,7 +8061,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 63.5 0)
+			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7808,7 +8072,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 118.11 63.5 0)
+			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7819,7 +8083,7 @@
 			)
 		)
 		(property "LCSC" "C17408"
-			(at 118.11 63.5 0)
+			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7846,7 +8110,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 49.53 135.89 180)
+		(at 46.99 135.89 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7856,7 +8120,7 @@
 		(dnp no)
 		(uuid "a6506af6-3f4b-4f37-b72d-5e5897cf2671")
 		(property "Reference" "D1"
-			(at 49.53 132.08 0)
+			(at 46.99 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7866,7 +8130,7 @@
 			)
 		)
 		(property "Value" "SS34"
-			(at 49.53 133.87 0)
+			(at 46.99 133.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7876,7 +8140,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 49.53 135.89 0)
+			(at 46.99 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7887,7 +8151,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/88503/1n4001.pdf"
-			(at 49.53 135.89 0)
+			(at 46.99 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7898,7 +8162,7 @@
 			)
 		)
 		(property "Description" "Schottky diode"
-			(at 49.53 135.89 0)
+			(at 46.99 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7909,7 +8173,7 @@
 			)
 		)
 		(property "LCSC" "C8678"
-			(at 49.53 135.89 0)
+			(at 46.99 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9517,7 +9781,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAV99")
-		(at 106.68 73.66 0)
+		(at 102.87 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9527,7 +9791,7 @@
 		(dnp no)
 		(uuid "f8e4cf0c-bbd7-4f5a-a5eb-537bb0de1bcb")
 		(property "Reference" "D5"
-			(at 102.404 70.358 0)
+			(at 98.594 70.358 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9537,7 +9801,7 @@
 			)
 		)
 		(property "Value" "BAR64-04"
-			(at 109.474 70.358 0)
+			(at 105.664 70.358 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9547,7 +9811,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 106.68 73.66 0)
+			(at 102.87 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9558,7 +9822,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3e3ae81a974eefb52917ce8bd1d64f0d.pdf?productCode=C5557742"
-			(at 106.68 73.66 0)
+			(at 102.87 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9569,7 +9833,7 @@
 			)
 		)
 		(property "Description" "Infineon BAR64-04 RF PIN diode, series pair, SOT-23"
-			(at 106.68 73.66 0)
+			(at 102.87 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9580,7 +9844,7 @@
 			)
 		)
 		(property "LCSC" "C5557742"
-			(at 106.68 73.66 0)
+			(at 102.87 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
